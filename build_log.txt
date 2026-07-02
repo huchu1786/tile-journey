@@ -1,0 +1,1730 @@
+Launching lib\main.dart on sdk gphone64 x86 64 in debug mode...
+Running Gradle task 'assembleDebug'...                             95.2s
+√ Built build\app\outputs\flutter-apk\app-debug.apk
+Installing build\app\outputs\flutter-apk\app-debug.apk...          33.7s
+
+Flutter run key commands.
+h List all available interactive commands.
+c Clear the screen
+q Quit (terminate the application on the device).
+A Dart VM Service on sdk gphone64 x86 64 is available at: http://127.0.0.1:53599/bnwSZ8itpX0=/
+W/mzsh.tiles_club( 6137): ClassLoaderContext classpath size mismatch. expected=1, found=0 (DLC[];PCL[base.apk*3231323527]{PCL[/system/framework/org.apache.http.legacy.jar*4247870504]#PCL[/system/framework/com.android.location.provider.jar*1570284764]#PCL[/system/framework/com.android.media.remotedisplay.jar*487574312]#PCL[/system_ext/framework/com.android.extensions.appfunctions.jar*2880224042]#PCL[/system_ext/framework/androidx.window.extensions.jar*1030441313]#PCL[/system_ext/framework/androidx.window.sidecar.jar*3860983653]} | DLC[];PCL[])
+D/ApplicationLoaders( 6137): Returning zygote-cached class loader: /system/framework/org.apache.http.legacy.jar
+D/ApplicationLoaders( 6137): Returning zygote-cached class loader: /system/framework/com.android.location.provider.jar
+D/ApplicationLoaders( 6137): Returning zygote-cached class loader: /system/framework/com.android.media.remotedisplay.jar
+D/ApplicationLoaders( 6137): Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+D/ApplicationLoaders( 6137): Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+I/mzsh.tiles_club( 6137): AssetManager2(0x78157c4bc058) locale list changing from [] to [en-US]
+W/System  ( 6137): ClassLoader referenced unknown path: 
+D/nativeloader( 6137): Configuring clns-12 for other apk . target_sdk_version=37, uses_libraries=, library_path=/data/app/~~IKmzmv9A3UU7pdj-jMeb7A==/com.google.android.gms-_i7JPEacDmmlwpWLILppRA==/lib/x86_64:/data/app/~~IKmzmv9A3UU7pdj-jMeb7A==/com.google.android.gms-_i7JPEacDmmlwpWLILppRA==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+I/mzsh.tiles_club( 6137): AssetManager2(0x78157c4c2458) locale list changing from [] to [en-US]
+The Flutter DevTools debugger and profiler on sdk gphone64 x86 64 is available at: http://127.0.0.1:9100?uri=http://127.0.0.1:53599/bnwSZ8itpX0=/
+I/DynamiteModule( 6137): Considering local module com.google.android.gms.ads.dynamite:0 and remote module com.google.android.gms.ads.dynamite:260480602
+I/DynamiteModule( 6137): Selected remote version of com.google.android.gms.ads.dynamite, version >= 260480602
+W/mzsh.tiles_club( 6137): ClassLoaderContext classpath element checksum mismatch. expected=3231323527, found=528598722 (DLC[];PCL[base.apk*3231323527]{PCL[/system/framework/org.apache.http.legacy.jar*4247870504]#PCL[/system/framework/com.android.location.provider.jar*1570284764]#PCL[/system/framework/com.android.media.remotedisplay.jar*487574312]#PCL[/system_ext/framework/com.android.extensions.appfunctions.jar*2880224042]#PCL[/system_ext/framework/androidx.window.extensions.jar*1030441313]#PCL[/system_ext/framework/androidx.window.sidecar.jar*3860983653]} | DLC[];PCL[/data/app/~~DCJ33rVM1vDlQI9o41gXAA==/com.rmzsh.tiles_club-Q3eAcJC2ng_iRa_1JJSUOQ==/base.apk*528598722]{PCL[/system_ext/framework/androidx.window.extensions.jar*1030441313]#PCL[/system_ext/framework/androidx.window.sidecar.jar*3860983653]})
+I/mzsh.tiles_club( 6137): AssetManager2(0x78157c4bdc78) locale list changing from [] to [en-US]
+I/mzsh.tiles_club( 6137): AssetManager2(0x78157c4cb0f8) locale list changing from [] to [en-US]
+I/mzsh.tiles_club( 6137): Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+D/DynamitePackage( 6137): Instantiated singleton DynamitePackage.
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraMobileAdsSettingManagerCreatorImpl
+I/mzsh.tiles_club( 6137): Background concurrent mark compact GC freed 1842KB AllocSpace bytes, 4(80KB) LOS objects, 49% free, 4192KB/8383KB, paused 10.980ms,8.682ms total 273.641ms
+I/mzsh.tiles_club( 6137): AssetManager2(0x78157c4bdc78) locale list changing from [] to [en-US]
+I/WebViewFactory( 6137): Loading com.google.android.webview version 133.0.6943.137 (code 694313738)
+W/ResourcesManager( 6137): Found a null ResourcesImpl, skipped.
+W/ResourcesManager( 6137): Found a null ResourcesImpl, skipped.
+W/ResourcesManager( 6137): Found a null ResourcesImpl, skipped.
+I/mzsh.tiles_club( 6137): AssetManager2(0x78157c4c5978) locale list changing from [] to [en-US]
+I/mzsh.tiles_club( 6137): AssetManager2(0x78157c4c46b8) locale list changing from [] to [en-US]
+I/mzsh.tiles_club( 6137): AssetManager2(0x78157c4c3d58) locale list changing from [] to [en-US]
+I/mzsh.tiles_club( 6137): AssetManager2(0x78157c4cadd8) locale list changing from [] to [en-US]
+I/mzsh.tiles_club( 6137): AssetManager2(0x78157c4c6918) locale list changing from [] to [en-US]
+V/ResourcesManager( 6137): The following library key has been added: ResourcesKey{ mHash=ae542da4 mResDir=null mSplitDirs=[] mOverlayDirs=[] mLibDirs=[/data/app/~~VNfvm0R64AAbd8bk3gsJPw==/com.google.android.webview-KVMZZa8In0N8KmijCCOt1A==/WebViewGoogle.apk,/data/app/~~EWL0g7Ufi4ns7obxtSTtHA==/com.google.android.trichromelibrary_694313738-yi2IKHXKwKhjaN6WjDnxFQ==/TrichromeLibrary.apk] mDisplayId=0 mOverrideConfig=v36 mCompatInfo={420dpi always-compat} mLoaders=[]}
+W/mzsh.tiles_club( 6137): Failed to find entry 'classes.dex': Entry not found
+D/nativeloader( 6137): Configuring clns-13 for other apk /data/app/~~EWL0g7Ufi4ns7obxtSTtHA==/com.google.android.trichromelibrary_694313738-yi2IKHXKwKhjaN6WjDnxFQ==/TrichromeLibrary.apk. target_sdk_version=34, uses_libraries=ALL, library_path=/data/app/~~VNfvm0R64AAbd8bk3gsJPw==/com.google.android.webview-KVMZZa8In0N8KmijCCOt1A==/lib/x86_64:/data/app/~~VNfvm0R64AAbd8bk3gsJPw==/com.google.android.webview-KVMZZa8In0N8KmijCCOt1A==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~EWL0g7Ufi4ns7obxtSTtHA==/com.google.android.trichromelibrary_694313738-yi2IKHXKwKhjaN6WjDnxFQ==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+D/ApplicationLoaders( 6137): Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+D/nativeloader( 6137): Configuring clns-14 for other apk /data/app/~~VNfvm0R64AAbd8bk3gsJPw==/com.google.android.webview-KVMZZa8In0N8KmijCCOt1A==/WebViewGoogle.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~VNfvm0R64AAbd8bk3gsJPw==/com.google.android.webview-KVMZZa8In0N8KmijCCOt1A==/lib/x86_64:/data/app/~~VNfvm0R64AAbd8bk3gsJPw==/com.google.android.webview-KVMZZa8In0N8KmijCCOt1A==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~EWL0g7Ufi4ns7obxtSTtHA==/com.google.android.trichromelibrary_694313738-yi2IKHXKwKhjaN6WjDnxFQ==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+I/cr_WVCFactoryProvider( 6137): version=133.0.6943.137 (694313738) minSdkVersion=29 isBundle=false multiprocess=true packageId=2
+D/nativeloader( 6137): Load /data/app/~~EWL0g7Ufi4ns7obxtSTtHA==/com.google.android.trichromelibrary_694313738-yi2IKHXKwKhjaN6WjDnxFQ==/TrichromeLibrary.apk!/lib/x86_64/libmonochrome_64.so using class loader ns clns-14 (caller=/data/app/~~VNfvm0R64AAbd8bk3gsJPw==/com.google.android.webview-KVMZZa8In0N8KmijCCOt1A==/WebViewGoogle.apk): ok
+D/nativeloader( 6137): Load /system/lib64/libwebviewchromium_plat_support.so using class loader ns clns-14 (caller=/data/app/~~VNfvm0R64AAbd8bk3gsJPw==/com.google.android.webview-KVMZZa8In0N8KmijCCOt1A==/WebViewGoogle.apk): ok
+E/chromium( 6137): [0624/184454.462705:ERROR:variations_seed_loader.cc(39)] Seed missing signature.
+I/chromium( 6137): [INFO:variations_seed_loader.cc(67)] Failed to open file for reading.: No such file or directory (2)
+I/cr_LibraryLoader( 6137): Successfully loaded native library
+I/cr_CachingUmaRecorder( 6137): Flushed 6 samples from 6 histograms, 0 samples were dropped.
+I/cr_CombinedPProvider( 6137): #registerProvider() provider:WV.C8@d0d3dc3 isPolicyCacheEnabled:false policyProvidersSize:0
+I/cr_PolicyProvider( 6137): #setManagerAndSource() 0
+I/cr_CombinedPProvider( 6137): #linkNativeInternal() 1
+I/cr_AppResProvider( 6137): #getApplicationRestrictionsFromUserManager() Bundle[EMPTY_PARCEL]
+I/cr_PolicyProvider( 6137): #notifySettingsAvailable() 0
+I/cr_CombinedPProvider( 6137): #onSettingsAvailable() 0
+I/cr_CombinedPProvider( 6137): #flushPolicies()
+I/mzsh.tiles_club( 6137): AssetManager2(0x78157c4bc058) locale list changing from [] to [en-US]
+I/mzsh.tiles_club( 6137): AssetManager2(0x78157c4ca798) locale list changing from [] to [en-US]
+I/Choreographer( 6137): Skipped 778 frames!  The application may be doing too much work on its main thread.
+I/CameraManagerGlobal( 6137): Connecting to camera service
+D/ApplicationLoaders( 6137): Returning zygote-cached class loader: /system/framework/org.apache.http.legacy.jar
+D/ApplicationLoaders( 6137): Returning zygote-cached class loader: /system/framework/com.android.location.provider.jar
+D/ApplicationLoaders( 6137): Returning zygote-cached class loader: /system/framework/com.android.media.remotedisplay.jar
+D/ApplicationLoaders( 6137): Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+D/ApplicationLoaders( 6137): Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+I/mzsh.tiles_club( 6137): AssetManager2(0x78157c4c5658) locale list changing from [] to [en-US]
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/Ads     ( 6137): Invoke Firebase method getInstance error.
+W/Ads     ( 6137): The Google Mobile Ads SDK will not integrate with Firebase. Admob/Firebase integration requires the latest Firebase SDK jar, but Firebase SDK is either missing or out of date
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.CACHE
+I/DynamiteModule( 6137): Considering local module com.google.android.gms.ads.dynamite:0 and remote module com.google.android.gms.ads.dynamite:260480602
+I/DynamiteModule( 6137): Selected remote version of com.google.android.gms.ads.dynamite, version >= 260480602
+V/DynamiteModule( 6137): Dynamite loader version >= 2, using loadModule2NoCrashUtils
+I/mzsh.tiles_club( 6137): AssetManager2(0x78157c4c8858) locale list changing from [] to [en-US]
+I/mzsh.tiles_club( 6137): AssetManager2(0x78157c4c5338) locale list changing from [] to [en-US]
+I/mzsh.tiles_club( 6137): AssetManager2(0x78157c4c5018) locale list changing from [] to [en-US]
+I/Ads     ( 6137): This request is sent from a test device.
+W/mzsh.tiles_club( 6137): Suspending all threads took: 43.355ms
+W/mzsh.tiles_club( 6137): Weak pointer dereference blocked for 19 milliseconds.
+W/mzsh.tiles_club( 6137): Verification of void com.google.android.gms.ads.BaseAdView.<init>(android.content.Context, android.util.AttributeSet, int, int) took 116.679ms (111.42 bytecodes/s) (0B arena alloc)
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+I/mzsh.tiles_club( 6137): Background concurrent mark compact GC freed 4309KB AllocSpace bytes, 17(460KB) LOS objects, 49% free, 6139KB/11MB, paused 227.339ms,103.330ms total 3.680s
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+W/Ads     ( 6137): Not retrying to fetch app settings
+W/cr_media( 6137): BLUETOOTH_CONNECT permission is missing.
+W/cr_media( 6137): getBluetoothAdapter() requires BLUETOOTH permission
+W/cr_media( 6137): registerBluetoothIntentsIfNeeded: Requires BLUETOOTH permission
+W/libc    ( 6137): Access denied finding property "vendor.mesa.log"
+W/libc    ( 6137): Access denied finding property "vendor.mesa.log.file"
+E/MESA    ( 6137): Failed to open rendernode: No such file or directory
+I/Choreographer( 6137): Skipped 442 frames!  The application may be doing too much work on its main thread.
+D/vulkan  ( 6137): searching for layers in '/data/app/~~DCJ33rVM1vDlQI9o41gXAA==/com.rmzsh.tiles_club-Q3eAcJC2ng_iRa_1JJSUOQ==/lib/x86_64'
+D/vulkan  ( 6137): searching for layers in '/data/app/~~DCJ33rVM1vDlQI9o41gXAA==/com.rmzsh.tiles_club-Q3eAcJC2ng_iRa_1JJSUOQ==/base.apk!/lib/x86_64'
+W/libc    ( 6137): Access denied finding property "vendor.mesa.vk.trace.per.submit"
+W/libc    ( 6137): Access denied finding property "vendor.mesa.gallium.print.optio"
+W/libc    ( 6137): Access denied finding property "vendor.mesa.vk.trace.frame"
+W/libc    ( 6137): Access denied finding property "vendor.mesa.vk.wsi.headless.swa"
+W/Ads     ( 6137): Not retrying to fetch app settings
+W/chromium( 6137): [WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+E/SurfaceSyncGroup( 6137): Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[MainActivity]#2) as ready
+E/SurfaceSyncGroup( 6137): Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[MainActivity]#3) as ready
+I/Ads     ( 6137): JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html:1054)
+I/chromium( 6137): [INFO:CONSOLE(1054)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html (1054)
+I/HWUI    ( 6137): Davey! duration=2378ms; Flags=1, FrameTimelineVsyncId=33062, IntendedVsync=1390974182888, Vsync=1391090849550, InputEventId=0, HandleInputStart=1391137952900, AnimationStart=1391138049600, PerformTraversalsStart=1391163277600, DrawStart=1391212445100, FrameDeadline=1390990849554, FrameStartTime=1391096041400, FrameInterval=16666666, WorkloadTarget=16666666, SyncQueued=1391237925600, SyncStart=1391253904500, IssueDrawCommandsStart=1391265527500, SwapBuffers=1393223997000, FrameCompleted=1393368640100, DequeueBufferDuration=127671100, QueueBufferDuration=5776100, GpuCompleted=1393246660100, SwapBuffersCompleted=1393368640100, DisplayPresentTime=0, CommandSubmissionCompleted=1393223997000, 
+I/Choreographer( 6137): Skipped 155 frames!  The application may be doing too much work on its main thread.
+D/InsetsController( 6137): hide(ime(), fromIme=false)
+I/ImeTracker( 6137): com.rmzsh.tiles_club:3aa2eca5: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+W/WindowOnBackDispatcher( 6137): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 6137): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 2.6 pixels on the bottom.
+
+The relevant error-causing widget was:
+  Column Column:file:///C:/Users/rmzsh/Documents/tiles_club/lib/screens/home_screen.dart:153:17
+
+To inspect this widget in Flutter DevTools, visit:
+http://127.0.0.1:9100/#/inspector?uri=http%3A%2F%2F127.0.0.1%3A53599%2FbnwSZ8itpX0%3D%2F&inspectorRef=inspector-0
+
+The overflowing RenderFlex has an orientation of Axis.vertical.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#78a7f relayoutBoundary=up5 OVERFLOWING:
+  needs compositing
+  creator: Column ← Stack ← MediaQuery ← Padding ← SafeArea ← Padding ← DecoratedBox ← Container ←
+    AnimatedBuilder ← KeyedSubtree-[GlobalKey#ff95e] ← _BodyBuilder ← MediaQuery ← ⋯
+  parentData: not positioned; offset=Offset(0.0, 0.0) (can use size)
+  constraints: BoxConstraints(0.0<=w<=411.4, 0.0<=h<=683.4)
+  size: Size(411.4, 683.4)
+  direction: vertical
+  mainAxisAlignment: start
+  mainAxisSize: max
+  crossAxisAlignment: center
+  verticalDirection: down
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+
+I/Ads     ( 6137): Ad failed to load : 3
+W/WindowOnBackDispatcher( 6137): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 6137): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+Another exception was thrown: A RenderFlex overflowed by 25 pixels on the right.
+D/AudioSystem( 6137): onNewServiceWithAdapter: media.audio_flinger service obtained 0x78165c542380
+D/AudioSystem( 6137): getService: checking for service media.audio_flinger: 0x78162c522b80
+V/MediaPlayer( 6137): resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+V/MediaPlayer( 6137): cleanDrmObj: mDrmObj=null mDrmSessionId=null
+I/Ads     ( 6137): Ad failed to load : 2
+I/Ads     ( 6137): Ad failed to load : 2
+E/MediaPlayerNative( 6137): error (-38, 0)
+E/MediaPlayer( 6137): Error (-38,0)
+V/MediaPlayer( 6137): resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+V/MediaPlayer( 6137): cleanDrmObj: mDrmObj=null mDrmSessionId=null
+V/MediaPlayer( 6137): resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+V/MediaPlayer( 6137): cleanDrmObj: mDrmObj=null mDrmSessionId=null
+I/flutter ( 6137): [31mAudioPlayers Exception: AudioPlayerException(
+I/flutter ( 6137): 	AssetSource(path: sounds/click.wav), 
+I/flutter ( 6137): 	PlatformException(AndroidAudioError, MEDIA_ERROR_UNKNOWN {what:-38}, MEDIA_ERROR_UNKNOWN {extra:0}, null)[0m
+E/flutter ( 6137): [ERROR:flutter/runtime/dart_vm_initializer.cc(41)] Unhandled Exception: PlatformException(AndroidAudioError, MEDIA_ERROR_UNKNOWN {what:-38}, MEDIA_ERROR_UNKNOWN {extra:0}, null)
+E/flutter ( 6137): 
+W/WindowOnBackDispatcher( 6137): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 6137): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+E/flutter ( 6137): [ERROR:flutter/runtime/dart_vm_initializer.cc(41)] Unhandled Exception: PlatformException(AndroidAudioError, null, java.lang.IllegalStateException
+E/flutter ( 6137): 	at android.media.MediaPlayer._setDataSource(Native Method)
+E/flutter ( 6137): 	at android.media.MediaPlayer.setDataSource(MediaPlayer.java:1300)
+E/flutter ( 6137): 	at android.media.MediaPlayer.setDataSource(MediaPlayer.java:1281)
+E/flutter ( 6137): 	at android.media.MediaPlayer.setDataSource(MediaPlayer.java:1238)
+E/flutter ( 6137): 	at android.media.MediaPlayer.setDataSource(MediaPlayer.java:1215)
+E/flutter ( 6137): 	at android.media.MediaPlayer.setDataSource(MediaPlayer.java:1180)
+E/flutter ( 6137): 	at xyz.luan.audioplayers.source.UrlSource.setForMediaPlayer(UrlSource.kt:16)
+E/flutter ( 6137): 	at xyz.luan.audioplayers.player.MediaPlayerPlayer.setSource(MediaPlayerPlayer.kt:55)
+E/flutter ( 6137): 	at xyz.luan.audioplayers.player.WrappedPlayer.setSource(WrappedPlayer.kt:32)
+E/flutter ( 6137): 	at xyz.luan.audioplayers.AudioplayersPlugin.methodHandler(AudioplayersPlugin.kt:127)
+E/flutter ( 6137): 	at xyz.luan.audioplayers.AudioplayersPlugin.access$methodHandler(AudioplayersPlugin.kt:29)
+E/flutter ( 6137): 	at xyz.luan.audioplayers.AudioplayersPlugin$onAttachedToEngine$1$1.invoke(AudioplayersPlugin.kt:50)
+E/flutter ( 6137): 	at xyz.luan.audioplayers.AudioplayersPlugin$onAttachedToEngine$1$1.invoke(AudioplayersPlugin.kt:50)
+E/flutter ( 6137): 	at xyz.luan.audioplayers.AudioplayersPlugin$safeCall$1.invokeSuspend(AudioplayersPlugin.kt:75)
+E/flutter ( 6137): 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+E/flutter ( 6137): 	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:108)
+E/flutter ( 6137): 	at kotlinx.coroutines.internal.LimitedDispatcher$Worker.run(LimitedDispatcher.kt:115)
+E/flutter ( 6137): 	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:103)
+E/flutter ( 6137): 	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:584)
+E/flutter ( 6137): 	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:793)
+E/flutter ( 6137): 	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:697)
+E/flutter ( 6137): 	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:684)
+E/flutter ( 6137): , null)
+E/flutter ( 6137): #0      StandardMethodCodec.decodeEnvelope (package:flutter/src/services/message_codecs.dart:648:7)
+E/flutter ( 6137): #1      MethodChannel._invokeMethod (package:flutter/src/services/platform_channel.dart:334:18)
+E/flutter ( 6137): <asynchronous suspension>
+E/flutter ( 6137): #2      AudioPlayer._completePrepared (package:audioplayers/src/audioplayer.dart:320:5)
+E/flutter ( 6137): <asynchronous suspension>
+E/flutter ( 6137): #3      AudioPlayer.setSourceAsset (package:audioplayers/src/audioplayer.dart:362:5)
+E/flutter ( 6137): <asynchronous suspension>
+E/flutter ( 6137): #4      AudioPlayer.setSource (package:audioplayers/src/audioplayer.dart:300:5)
+E/flutter ( 6137): <asynchronous suspension>
+E/flutter ( 6137): #5      SoundService.initialize (package:tiles_club/services/sound_service.dart:24:5)
+E/flutter ( 6137): <asynchronous suspension>
+E/flutter ( 6137): 
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+D/MediaCodecList( 6137): codecHandlesFormat: no format, so no extra checks
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.CACHE
+D/CCodec  ( 6137): allocate(c2.android.raw.decoder)
+I/ApexCodecsLazy( 6137): Failed to load libcom.android.media.swcodec.apexcodecs.so: dlopen failed: library "libcom.android.media.swcodec.apexcodecs.so" not found
+I/Codec2Client( 6137): Available Codec2 services: "default" "software"
+I/CCodec  ( 6137): setting up 'default' as default (vendor) store
+I/CCodec  ( 6137): Created component [c2.android.raw.decoder] for [c2.android.raw.decoder]
+D/CCodecConfig( 6137): read media type: audio/raw
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.max-count.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.subscribed-indices.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: input.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.buffers.pool-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.pool-ids.values
+W/CCodec  ( 6137): [c2.android.raw.decoder] previous call to allocate exceeded timeout
+I/CCodecConfig( 6137): query failed after returning 9 values (BAD_INDEX)
+D/CCodecConfig( 6137): c2 config diff is Dict {
+D/CCodecConfig( 6137):   c2::u32 coded.bitrate.value = 64000
+D/CCodecConfig( 6137):   c2::u32 input.buffers.max-size.value = 65536
+D/CCodecConfig( 6137):   c2::u32 input.delay.value = 0
+D/CCodecConfig( 6137):   string input.media-type.value = "audio/raw"
+D/CCodecConfig( 6137):   c2::u32 output.large-frame.max-size = 0
+D/CCodecConfig( 6137):   c2::u32 output.large-frame.threshold-size = 0
+D/CCodecConfig( 6137):   string output.media-type.value = "audio/raw"
+D/CCodecConfig( 6137):   c2::u32 raw.channel-count.value = 2
+D/CCodecConfig( 6137):   c2::u32 raw.pcm-encoding.value = 0
+D/CCodecConfig( 6137):   c2::u32 raw.sample-rate.value = 44100
+D/CCodecConfig( 6137): }
+E/MediaCodec( 6137): Codec reported err 0x80000000/UNKNOWN_ERROR, actionCode 0, while in state 2/INITIALIZED
+I/hw-BpHwBinder( 6137): onLastStrongRef automatically unlinking death recipients
+E/MediaCodec( 6137): Media Quality Service not found.
+E/MediaCodec( 6137): configure() is valid only at Initialized state; currently at Released state
+E/NdkMediaCodec( 6137): configure: err(-38), failed with format: AMessage(what = 0x00000000) = {
+E/NdkMediaCodec( 6137):   string mime = "audio/raw"
+E/NdkMediaCodec( 6137):   int64_t durationUs = 40000
+E/NdkMediaCodec( 6137):   int32_t track-id = 1
+E/NdkMediaCodec( 6137):   int32_t channel-count = 1
+E/NdkMediaCodec( 6137):   int32_t sample-rate = 44100
+E/NdkMediaCodec( 6137):   int32_t bits-per-sample = 16
+E/NdkMediaCodec( 6137):   int32_t channel-mask = 0
+E/NdkMediaCodec( 6137):   int32_t pcm-encoding = 2
+E/NdkMediaCodec( 6137): }
+E/NdkMediaCodec( 6137): untranslated sf error code: -38
+E/SoundPool::Sound( 6137): doLoad: unable to load sound
+W/SoundPool( 6137): play soundID 1 not READY
+I/mzsh.tiles_club( 6137): Background concurrent mark compact GC freed 6661KB AllocSpace bytes, 8(352KB) LOS objects, 49% free, 5618KB/10MB, paused 211.791ms,277.443ms total 9.135s
+I/DynamiteModule( 6137): Considering local module com.google.android.gms.ads.dynamite:0 and remote module com.google.android.gms.ads.dynamite:260480602
+I/DynamiteModule( 6137): Selected remote version of com.google.android.gms.ads.dynamite, version >= 260480602
+V/DynamiteModule( 6137): Dynamite loader version >= 2, using loadModule2NoCrashUtils
+I/mzsh.tiles_club( 6137): AssetManager2(0x78157c4f9278) locale list changing from [] to [en-US]
+I/mzsh.tiles_club( 6137): AssetManager2(0x78157c4f4778) locale list changing from [] to [en-US]
+I/mzsh.tiles_club( 6137): AssetManager2(0x78157c4f4458) locale list changing from [] to [en-US]
+I/Ads     ( 6137): This request is sent from a test device.
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/Ads     ( 6137): Not retrying to fetch app settings
+D/MediaCodecList( 6137): codecHandlesFormat: no format, so no extra checks
+D/CCodec  ( 6137): allocate(c2.android.raw.decoder)
+I/CCodec  ( 6137): setting up 'default' as default (vendor) store
+I/CCodec  ( 6137): Created component [c2.android.raw.decoder] for [c2.android.raw.decoder]
+D/CCodecConfig( 6137): read media type: audio/raw
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.max-count.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.subscribed-indices.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: input.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.buffers.pool-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.pool-ids.values
+I/CCodecConfig( 6137): query failed after returning 9 values (BAD_INDEX)
+D/CCodecConfig( 6137): c2 config diff is Dict {
+D/CCodecConfig( 6137):   c2::u32 coded.bitrate.value = 64000
+D/CCodecConfig( 6137):   c2::u32 input.buffers.max-size.value = 65536
+D/CCodecConfig( 6137):   c2::u32 input.delay.value = 0
+D/CCodecConfig( 6137):   string input.media-type.value = "audio/raw"
+D/CCodecConfig( 6137):   c2::u32 output.large-frame.max-size = 0
+D/CCodecConfig( 6137):   c2::u32 output.large-frame.threshold-size = 0
+D/CCodecConfig( 6137):   string output.media-type.value = "audio/raw"
+D/CCodecConfig( 6137):   c2::u32 raw.channel-count.value = 2
+D/CCodecConfig( 6137):   c2::u32 raw.pcm-encoding.value = 0
+D/CCodecConfig( 6137):   c2::u32 raw.sample-rate.value = 44100
+D/CCodecConfig( 6137): }
+E/MediaCodec( 6137): Media Quality Service not found.
+D/CCodec  ( 6137): [c2.android.raw.decoder] buffers are bound to CCodec for this session
+D/CCodecConfig( 6137): no c2 equivalents for durationUs
+D/CCodecConfig( 6137): no c2 equivalents for track-id
+D/CCodecConfig( 6137): no c2 equivalents for bits-per-sample
+D/CCodecConfig( 6137): no c2 equivalents for flags
+D/CCodecConfig( 6137): c2 config diff is   c2::u32 raw.channel-count.value = 1
+W/Codec2Client( 6137): query -- param skipped: index = 1107298332.
+D/CCodec  ( 6137): encoding statistics level = 0
+D/CCodec  ( 6137): setup formats input: AMessage(what = 0x00000000) = {
+D/CCodec  ( 6137):   int32_t android._codec-pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t bitrate = 64000
+D/CCodec  ( 6137):   int32_t channel-count = 1
+D/CCodec  ( 6137):   int32_t max-input-size = 65536
+D/CCodec  ( 6137):   string mime = "audio/raw"
+D/CCodec  ( 6137):   int32_t pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t sample-rate = 44100
+D/CCodec  ( 6137): }
+D/CCodec  ( 6137): setup formats output: AMessage(what = 0x00000000) = {
+D/CCodec  ( 6137):   int32_t android._codec-pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t buffer-batch-max-output-size = 0
+D/CCodec  ( 6137):   int32_t buffer-batch-threshold-output-size = 0
+D/CCodec  ( 6137):   int32_t channel-count = 1
+D/CCodec  ( 6137):   string mime = "audio/raw"
+D/CCodec  ( 6137):   int32_t pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t sample-rate = 44100
+D/CCodec  ( 6137):   int32_t channel-mask = 0
+D/CCodec  ( 6137):   int32_t android._config-pcm-encoding = 2
+D/CCodec  ( 6137): }
+I/CCodecConfig( 6137): query failed after returning 9 values (BAD_INDEX)
+E/mzsh.tiles_club( 6137): Failed to query component interface for required system resources: 6
+W/Codec2Client( 6137): query -- param skipped: index = 1342179345.
+W/Codec2Client( 6137): query -- param skipped: index = 2415921170.
+D/C2Store ( 6137): Using DMABUF Heaps
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#635] Created input block pool with allocatorID 16 => poolID 17 - OK (0)
+I/CCodecBufferChannel( 6137): [c2.android.raw.decoder#635] Created output block pool with allocatorID 16 => poolID 37 - OK
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#635] Configured output block pool ids 37 => OK
+I/DMABUFHEAPS( 6137): Using DMA-BUF heap named: system
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#635] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#635] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#635] MediaCodec discarded an unknown buffer
+I/hw-BpHwBinder( 6137): onLastStrongRef automatically unlinking death recipients
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@8065244
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@3e7dc6a
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@2dd555b
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@7a141f8
+D/InsetsController( 6137): hide(ime(), fromIme=false)
+I/ImeTracker( 6137): com.rmzsh.tiles_club:1e6bef78: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+D/BufferPoolAccessor2.0( 6137): bufferpool2 0x78153c589a78 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 1/2 (fetch/transfer)
+D/BufferPoolAccessor2.0( 6137): evictor expired: 1, evicted: 1
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@f92d6d1
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@3a485a4
+D/MediaCodecList( 6137): codecHandlesFormat: no format, so no extra checks
+D/CCodec  ( 6137): allocate(c2.android.raw.decoder)
+I/CCodec  ( 6137): setting up 'default' as default (vendor) store
+D/BufferPoolAccessor2.0( 6137): bufferpool2 0x78153c589a78 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 1/2 (fetch/transfer)
+D/BufferPoolAccessor2.0( 6137): Destruction - bufferpool2 0x78153c589a78 cached: 0/0M, 0/0% in use; allocs: 5, 0% recycled; transfers: 2, 50% unfetched
+I/CCodec  ( 6137): Created component [c2.android.raw.decoder] for [c2.android.raw.decoder]
+D/CCodecConfig( 6137): read media type: audio/raw
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.max-count.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.subscribed-indices.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: input.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.buffers.pool-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.pool-ids.values
+I/CCodecConfig( 6137): query failed after returning 9 values (BAD_INDEX)
+D/CCodecConfig( 6137): c2 config diff is Dict {
+D/CCodecConfig( 6137):   c2::u32 coded.bitrate.value = 64000
+D/CCodecConfig( 6137):   c2::u32 input.buffers.max-size.value = 65536
+D/CCodecConfig( 6137):   c2::u32 input.delay.value = 0
+D/CCodecConfig( 6137):   string input.media-type.value = "audio/raw"
+D/CCodecConfig( 6137):   c2::u32 output.large-frame.max-size = 0
+D/CCodecConfig( 6137):   c2::u32 output.large-frame.threshold-size = 0
+D/CCodecConfig( 6137):   string output.media-type.value = "audio/raw"
+D/CCodecConfig( 6137):   c2::u32 raw.channel-count.value = 2
+D/CCodecConfig( 6137):   c2::u32 raw.pcm-encoding.value = 0
+D/CCodecConfig( 6137):   c2::u32 raw.sample-rate.value = 44100
+D/CCodecConfig( 6137): }
+E/MediaCodec( 6137): Media Quality Service not found.
+D/CCodec  ( 6137): [c2.android.raw.decoder] buffers are bound to CCodec for this session
+D/CCodecConfig( 6137): no c2 equivalents for durationUs
+D/CCodecConfig( 6137): no c2 equivalents for track-id
+D/CCodecConfig( 6137): no c2 equivalents for bits-per-sample
+D/CCodecConfig( 6137): no c2 equivalents for flags
+D/CCodecConfig( 6137): c2 config diff is   c2::u32 raw.channel-count.value = 1
+W/Codec2Client( 6137): query -- param skipped: index = 1107298332.
+D/CCodec  ( 6137): encoding statistics level = 0
+D/CCodec  ( 6137): setup formats input: AMessage(what = 0x00000000) = {
+D/CCodec  ( 6137):   int32_t android._codec-pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t bitrate = 64000
+D/CCodec  ( 6137):   int32_t channel-count = 1
+D/CCodec  ( 6137):   int32_t max-input-size = 65536
+D/CCodec  ( 6137):   string mime = "audio/raw"
+D/CCodec  ( 6137):   int32_t pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t sample-rate = 44100
+D/CCodec  ( 6137): }
+D/CCodec  ( 6137): setup formats output: AMessage(what = 0x00000000) = {
+D/CCodec  ( 6137):   int32_t android._codec-pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t buffer-batch-max-output-size = 0
+D/CCodec  ( 6137):   int32_t buffer-batch-threshold-output-size = 0
+D/CCodec  ( 6137):   int32_t channel-count = 1
+D/CCodec  ( 6137):   string mime = "audio/raw"
+D/CCodec  ( 6137):   int32_t pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t sample-rate = 44100
+D/CCodec  ( 6137):   int32_t channel-mask = 0
+D/CCodec  ( 6137):   int32_t android._config-pcm-encoding = 2
+D/CCodec  ( 6137): }
+I/CCodecConfig( 6137): query failed after returning 9 values (BAD_INDEX)
+E/mzsh.tiles_club( 6137): Failed to query component interface for required system resources: 6
+W/Codec2Client( 6137): query -- param skipped: index = 1342179345.
+W/Codec2Client( 6137): query -- param skipped: index = 2415921170.
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#912] Created input block pool with allocatorID 16 => poolID 18 - OK (0)
+I/CCodecBufferChannel( 6137): [c2.android.raw.decoder#912] Created output block pool with allocatorID 16 => poolID 39 - OK
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#912] Configured output block pool ids 39 => OK
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#912] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#912] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#912] MediaCodec discarded an unknown buffer
+I/hw-BpHwBinder( 6137): onLastStrongRef automatically unlinking death recipients
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@e9d0f0d
+I/mzsh.tiles_club( 6137): Background concurrent mark compact GC freed 2951KB AllocSpace bytes, 14(4400KB) LOS objects, 49% free, 7530KB/14MB, paused 12.172ms,11.606ms total 389.130ms
+W/System  ( 6137): A resource failed to call close. 
+W/System  ( 6137): A resource failed to call close. 
+I/Ads     ( 6137): Created omid javascript session service.
+D/BufferPoolAccessor2.0( 6137): evictor expired: 1, evicted: 0
+I/mzsh.tiles_club( 6137): Background concurrent mark compact GC freed 628KB AllocSpace bytes, 18(5224KB) LOS objects, 49% free, 10MB/20MB, paused 10.950ms,33.080ms total 2.061s
+D/BufferPoolAccessor2.0( 6137): bufferpool2 0x78153c58cfa8 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 1/2 (fetch/transfer)
+D/BufferPoolAccessor2.0( 6137): evictor expired: 1, evicted: 1
+I/Ads     ( 6137): JS: The jsLoaded GMSG has been sent (https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html:1054)
+I/chromium( 6137): [INFO:CONSOLE(1054)] "The jsLoaded GMSG has been sent", source: https://googleads.g.doubleclick.net/mads/static/sdk/native/sdk-core-v40.html (1054)
+W/HWUI    ( 6137): Image decoding logging dropped!
+E/Ads     ( 6137): JS: Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20260618_00.0/simid_player_core.js:506)
+I/chromium( 6137): [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20260618_00.0/simid_player_core.js (506)
+D/CompatChangeReporter( 6137): Compat change id reported: 63938206; UID 10217; state: ENABLED
+I/DynamiteModule( 6137): Considering local module com.google.android.gms.ads.dynamite:0 and remote module com.google.android.gms.ads.dynamite:260480602
+I/DynamiteModule( 6137): Selected remote version of com.google.android.gms.ads.dynamite, version >= 260480602
+I/mzsh.tiles_club( 6137): AssetManager2(0x78157c4f5a38) locale list changing from [] to [en-US]
+I/mzsh.tiles_club( 6137): AssetManager2(0x78157c4fcab8) locale list changing from [] to [en-US]
+I/mzsh.tiles_club( 6137): AssetManager2(0x78157c4fbe38) locale list changing from [] to [en-US]
+E/Ads     ( 6137): JS: Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit" (https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20260618_00.0/simid_player_core.js:506)
+I/chromium( 6137): [INFO:CONSOLE(506)] "Refused to get unsafe header "X-Afma-Gcache-IsGcacheHit"", source: https://imasdk.googleapis.com/admob/sdkloader/gma_vast_video_player_20260618_00.0/simid_player_core.js (506)
+D/AudioSystem( 6137): onNewService: media.audio_policy service obtained 0x78162c5676e0
+D/AudioSystem( 6137): getService: checking for service media.audio_policy: 0x78162c5676e0
+I/Ads     ( 6137): Ad failed to load : 2
+I/cr_MediaCodecBridge( 6137): create MediaCodec video decoder, mime video/x-vnd.on2.vp9, decoder name c2.goldfish.vp9.decoder, block_model=false
+D/CCodec  ( 6137): allocate(c2.goldfish.vp9.decoder)
+I/CCodec  ( 6137): setting up 'default' as default (vendor) store
+I/CCodec  ( 6137): Created component [c2.goldfish.vp9.decoder] for [c2.goldfish.vp9.decoder]
+D/CCodecConfig( 6137): read media type: video/x-vnd.on2.vp9
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.max-count.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.subscribed-indices.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: input.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.buffers.pool-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.pool-ids.values
+D/ReflectedParamUpdater( 6137): ignored struct field coded.color-format.locations
+D/ReflectedParamUpdater( 6137): ignored struct field resources.needed.values
+D/CCodecConfig( 6137): ignoring local param raw.size (0xd2001800) as it is already supported
+D/CCodecConfig( 6137): ignoring local param default.color (0x5200180b) as it is already supported
+D/ReflectedParamUpdater( 6137): ignored struct field raw.hdr-static-info.mastering
+I/CCodecConfig( 6137): query failed after returning 13 values (BAD_INDEX)
+D/CCodecConfig( 6137): c2 config diff is Dict {
+D/CCodecConfig( 6137):   c2::u32 coded.pl.level = 28680
+D/CCodecConfig( 6137):   c2::u32 coded.pl.profile = 28672
+D/CCodecConfig( 6137):   c2::u32 coded.vui.color.matrix = 0
+D/CCodecConfig( 6137):   c2::u32 coded.vui.color.primaries = 0
+D/CCodecConfig( 6137):   c2::u32 coded.vui.color.range = 2
+D/CCodecConfig( 6137):   c2::u32 coded.vui.color.transfer = 0
+D/CCodecConfig( 6137):   c2::u32 default.color.matrix = 0
+D/CCodecConfig( 6137):   c2::u32 default.color.primaries = 0
+D/CCodecConfig( 6137):   c2::u32 default.color.range = 0
+D/CCodecConfig( 6137):   c2::u32 default.color.transfer = 0
+D/CCodecConfig( 6137):   c2::u32 input.buffers.max-size.value = 6291456
+D/CCodecConfig( 6137):   c2::u32 input.delay.value = 0
+D/CCodecConfig( 6137):   Buffer input.hdr10-plus-info.value = {
+D/CCodecConfig( 6137):   }
+D/CCodecConfig( 6137):   string input.media-type.value = "video/x-vnd.on2.vp9"
+D/CCodecConfig( 6137):   Buffer output.hdr10-plus-info.value = {
+D/CCodecConfig( 6137):   }
+D/CCodecConfig( 6137):   string output.media-type.value = "video/raw"
+D/CCodecConfig( 6137):   c2::u32 raw.color.matrix = 0
+D/CCodecConfig( 6137):   c2::u32 raw.color.primaries = 0
+D/CCodecConfig( 6137):   c2::u32 raw.color.range = 2
+D/CCodecConfig( 6137):   c2::u32 raw.color.transfer = 0
+D/CCodecConfig( 6137):   c2::u32 raw.max-size.height = 240
+D/CCodecConfig( 6137):   c2::u32 raw.max-size.width = 320
+D/CCodecConfig( 6137):   c2::u32 raw.pixel-format.value = 35
+D/CCodecConfig( 6137):   c2::i32 raw.rotation.flip = 0
+D/CCodecConfig( 6137):   c2::i32 raw.rotation.value = 0
+D/CCodecConfig( 6137):   c2::u32 raw.sar.height = 1
+D/CCodecConfig( 6137):   c2::u32 raw.sar.width = 1
+W/ColorUtils( 6137): expected specified color aspects (2:0:0:0)
+I/MediaCodec( 6137): MediaCodec will operate in async mode
+E/MediaCodec( 6137): Media Quality Service not found.
+D/SurfaceUtils( 6137): connecting to surface 0x7814ec551270, reason connectToSurface
+I/MediaCodec( 6137): [c2.goldfish.vp9.decoder] setting surface generation to 6284289
+D/SurfaceUtils( 6137): disconnecting from surface 0x7814ec551270, reason connectToSurface(reconnect)
+D/SurfaceUtils( 6137): connecting to surface 0x7814ec551260, reason connectToSurface(reconnect-with-listener)
+D/CCodec  ( 6137): [c2.goldfish.vp9.decoder] buffers are bound to CCodec for this session
+D/CCodecConfig( 6137): no c2 equivalents for native-window
+D/CCodecConfig( 6137): no c2 equivalents for native-window-generation
+D/CCodecConfig( 6137): no c2 equivalents for flags
+D/CCodecConfig( 6137): config failed => CORRUPTED
+D/CCodecConfig( 6137): c2 config diff is   c2::u32 raw.max-size.height = 640
+D/CCodecConfig( 6137):   c2::u32 raw.max-size.width = 360
+D/CCodecConfig( 6137):   c2::u32 raw.size.height = 640
+D/CCodecConfig( 6137):   c2::u32 raw.size.width = 360
+W/Codec2Client( 6137): query -- param skipped: index = 1107298332.
+D/CCodec  ( 6137): client requested max input size 153600, which is smaller than what component recommended (6291456); overriding with component recommendation.
+W/CCodec  ( 6137): This behavior is subject to change. It is recommended that app developers double check whether the requested max input size is in reasonable range.
+D/CCodec  ( 6137): encoding statistics level = 0
+D/CCodec  ( 6137): setup formats input: AMessage(what = 0x00000000) = {
+D/CCodec  ( 6137):   int32_t height = 640
+D/CCodec  ( 6137):   int32_t level = 256
+D/CCodec  ( 6137):   int32_t max-input-size = 6291456
+D/CCodec  ( 6137):   string mime = "video/x-vnd.on2.vp9"
+D/CCodec  ( 6137):   int32_t profile = 1
+D/CCodec  ( 6137):   int32_t width = 360
+D/CCodec  ( 6137):   Rect crop(0, 0, 359, 639)
+D/CCodec  ( 6137): }
+D/CCodec  ( 6137): setup formats output: AMessage(what = 0x00000000) = {
+D/CCodec  ( 6137):   int32_t android._color-format = 2135033992
+D/CCodec  ( 6137):   int32_t android._video-scaling = 1
+D/CCodec  ( 6137):   int32_t rotation-degrees = 0
+D/CCodec  ( 6137):   int32_t color-standard = 4
+D/CCodec  ( 6137):   int32_t color-range = 2
+D/CCodec  ( 6137):   int32_t color-transfer = 3
+D/CCodec  ( 6137):   int32_t sar-height = 1
+D/CCodec  ( 6137):   int32_t sar-width = 1
+D/CCodec  ( 6137):   Rect crop(0, 0, 359, 639)
+D/CCodec  ( 6137):   int32_t width = 360
+D/CCodec  ( 6137):   Buffer hdr10-plus-info = {
+D/CCodec  ( 6137):   }
+D/CCodec  ( 6137):   int32_t height = 640
+D/CCodec  ( 6137):   int32_t max-height = 640
+D/CCodec  ( 6137):   int32_t max-width = 360
+D/CCodec  ( 6137):   string mime = "video/raw"
+D/CCodec  ( 6137):   int32_t android._dataspace = 259
+D/CCodec  ( 6137):   int32_t color-format = 2130708361
+D/CCodec  ( 6137): }
+I/CCodecConfig( 6137): query failed after returning 13 values (BAD_INDEX)
+D/MediaCodec( 6137): keep callback message for reclaim
+W/Codec2Client( 6137): query -- param skipped: index = 1342179345.
+W/Codec2Client( 6137): query -- param skipped: index = 2415921170.
+W/Codec2Client( 6137): query -- param skipped: index = 2684356609.
+D/CCodecBufferChannel( 6137): [c2.goldfish.vp9.decoder#606] Created input block pool with allocatorID 16 => poolID 19 - OK (0)
+D/CCodecBufferChannel( 6137): [c2.goldfish.vp9.decoder#606] Query output surface allocator returned 0 params => BAD_INDEX (6)
+I/CCodecBufferChannel( 6137): [c2.goldfish.vp9.decoder#606] Created output block pool with allocatorID 18 => poolID 17 - OK
+D/CCodecBufferChannel( 6137): [c2.goldfish.vp9.decoder#606] Configured output block pool ids 17 => OK
+D/Codec2-OutputBufferQueue( 6137): remote graphic buffer migration 0/0
+D/Codec2Client( 6137): setOutputSurface -- failed to set consumer usage (6/BAD_INDEX)
+D/Codec2Client( 6137): setOutputSurface -- generation=6284289 consumer usage=0x900
+D/Codec2Client( 6137): Surface configure completed
+D/CCodecConfig( 6137): c2 config diff is   c2::u32 raw.crop.height = 640
+D/CCodecConfig( 6137):   c2::u32 raw.crop.left = 0
+D/CCodecConfig( 6137):   c2::u32 raw.crop.top = 0
+D/CCodecConfig( 6137):   c2::u32 raw.crop.width = 360
+W/chromium( 6137): [WARNING:sync_reader.cc(148)] ASR: No room in socket buffer.: Broken pipe (32)
+W/cr_MediaCodecBridge( 6137): Releasing: c2.goldfish.vp9.decoder
+D/SurfaceUtils( 6137): connecting to surface 0x7814ec55a680, reason connectToSurface
+I/MediaCodec( 6137): [c2.goldfish.vp9.decoder] setting surface generation to 6284290
+D/SurfaceUtils( 6137): disconnecting from surface 0x7814ec55a680, reason connectToSurface(reconnect)
+D/SurfaceUtils( 6137): connecting to surface 0x7814ec55a670, reason connectToSurface(reconnect-with-listener)
+D/Codec2-OutputBufferQueue( 6137): remote graphic buffer migration 4/4
+D/Codec2Client( 6137): setOutputSurface -- failed to set consumer usage (6/BAD_INDEX)
+D/Codec2Client( 6137): setOutputSurface -- generation=6284290 consumer usage=0x900
+D/Codec2Client( 6137): Surface configure completed
+D/SurfaceUtils( 6137): disconnecting from surface 0x7814ec551270, reason disconnectFromSurface
+D/CCodecBufferChannel( 6137): [c2.goldfish.vp9.decoder#606] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.goldfish.vp9.decoder#606] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.goldfish.vp9.decoder#606] MediaCodec discarded an unknown buffer
+I/hw-BpHwBinder( 6137): onLastStrongRef automatically unlinking death recipients
+D/CCodecBufferChannel( 6137): [c2.goldfish.vp9.decoder#606] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.goldfish.vp9.decoder#606] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.goldfish.vp9.decoder#606] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.goldfish.vp9.decoder#606] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.goldfish.vp9.decoder#606] MediaCodec discarded an unknown buffer
+D/SurfaceUtils( 6137): disconnecting from surface 0x7814ec55a680, reason disconnectFromSurface
+W/cr_MediaCodecBridge( 6137): Codec released
+D/BufferPoolAccessor2.0( 6137): bufferpool2 0x78153c5c7148 : 0(0 size) total buffers - 0(0 size) used buffers - 10/14 (recycle/alloc) - 4/20 (fetch/transfer)
+D/BufferPoolAccessor2.0( 6137): evictor expired: 1, evicted: 1
+I/Ads     ( 6137): Ad failed to load : 2
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.CACHE
+I/Ads     ( 6137): Ad failed to load : 3
+I/DynamiteModule( 6137): Considering local module com.google.android.gms.ads.dynamite:0 and remote module com.google.android.gms.ads.dynamite:260480602
+I/DynamiteModule( 6137): Selected remote version of com.google.android.gms.ads.dynamite, version >= 260480602
+V/DynamiteModule( 6137): Dynamite loader version >= 2, using loadModule2NoCrashUtils
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/mzsh.tiles_club( 6137): Background concurrent mark compact GC freed 8079KB AllocSpace bytes, 30(12MB) LOS objects, 49% free, 10MB/21MB, paused 12.733ms,95.077ms total 1.720s
+W/System  ( 6137): A resource failed to call close. 
+W/System  ( 6137): A resource failed to call close. 
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+I/Ads     ( 6137): Ad failed to load : 3
+W/HWUI    ( 6137): Image decoding logging dropped!
+I/AAudio  ( 6137): AAudioStreamBuilder_openStream() called ----------------------------------------
+I/AudioStreamBuilder( 6137): rate   =  44100, channels  = 2, channelMask = 0x3, format   = 5, sharing = SH, dir = OUTPUT
+I/AudioStreamBuilder( 6137): devices = AUDIO_PORT_HANDLE_NONE, sessionId = -1, perfMode = 11, callback: ON with frames = 4360
+I/AudioStreamBuilder( 6137): usage  =      1, contentType = 0, inputPreset = 0, allowedCapturePolicy = 0
+I/AudioStreamBuilder( 6137): privacy sensitive = false, opPackageName = (null), attributionTag = (null)
+D/AudioStreamBuilder( 6137): build, global mmap policy is 0
+D/AudioStreamBuilder( 6137): build, system mmap policy is 1
+D/AudioStreamBuilder( 6137): build, final mmap policy is 1
+D/AudioStreamBuilder( 6137): build, system mmap exclusive policy is 1
+D/AudioStreamBuilder( 6137): build, final mmap exclusive policy is 1
+D/AudioStreamBuilder( 6137): build() MMAP not used because AAUDIO_PERFORMANCE_MODE_LOW_LATENCY not requested.
+D/mzsh.tiles_club( 6137): PlayerBase::PlayerBase()
+D/AudioStreamTrack( 6137): open(), request notificationFrames = 0, frameCount = 0
+I/cr_MediaCodecBridge( 6137): create MediaCodec video decoder, mime video/x-vnd.on2.vp9, decoder name c2.goldfish.vp9.decoder, block_model=false
+D/CCodec  ( 6137): allocate(c2.goldfish.vp9.decoder)
+I/CCodec  ( 6137): setting up 'default' as default (vendor) store
+I/CCodec  ( 6137): Created component [c2.goldfish.vp9.decoder] for [c2.goldfish.vp9.decoder]
+D/CCodecConfig( 6137): read media type: video/x-vnd.on2.vp9
+D/AudioStreamTrack( 6137): open() flags changed from 0x00000008 to 0x00000000
+D/AudioStreamTrack( 6137): open() perfMode changed from 11 to 10
+D/AAudioStream( 6137): setState(s#1) from 0 to 2
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.max-count.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.subscribed-indices.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: input.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.buffers.pool-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.pool-ids.values
+D/ReflectedParamUpdater( 6137): ignored struct field coded.color-format.locations
+D/ReflectedParamUpdater( 6137): ignored struct field resources.needed.values
+D/CCodecConfig( 6137): ignoring local param raw.size (0xd2001800) as it is already supported
+D/CCodecConfig( 6137): ignoring local param default.color (0x5200180b) as it is already supported
+D/ReflectedParamUpdater( 6137): ignored struct field raw.hdr-static-info.mastering
+I/AAudio  ( 6137): AAudioStreamBuilder_openStream() returns 0 = AAUDIO_OK for s#1 ----------------
+I/CCodecConfig( 6137): query failed after returning 13 values (BAD_INDEX)
+D/CCodecConfig( 6137): c2 config diff is Dict {
+D/CCodecConfig( 6137):   c2::u32 coded.pl.level = 28680
+D/CCodecConfig( 6137):   c2::u32 coded.pl.profile = 28672
+D/CCodecConfig( 6137):   c2::u32 coded.vui.color.matrix = 0
+D/CCodecConfig( 6137):   c2::u32 coded.vui.color.primaries = 0
+D/CCodecConfig( 6137):   c2::u32 coded.vui.color.range = 2
+D/CCodecConfig( 6137):   c2::u32 coded.vui.color.transfer = 0
+D/CCodecConfig( 6137):   c2::u32 default.color.matrix = 0
+D/CCodecConfig( 6137):   c2::u32 default.color.primaries = 0
+D/CCodecConfig( 6137):   c2::u32 default.color.range = 0
+D/CCodecConfig( 6137):   c2::u32 default.color.transfer = 0
+D/CCodecConfig( 6137):   c2::u32 input.buffers.max-size.value = 6291456
+D/CCodecConfig( 6137):   c2::u32 input.delay.value = 0
+D/CCodecConfig( 6137):   Buffer input.hdr10-plus-info.value = {
+D/CCodecConfig( 6137):   }
+D/CCodecConfig( 6137):   string input.media-type.value = "video/x-vnd.on2.vp9"
+D/CCodecConfig( 6137):   Buffer output.hdr10-plus-info.value = {
+D/CCodecConfig( 6137):   }
+D/CCodecConfig( 6137):   string output.media-type.value = "video/raw"
+D/CCodecConfig( 6137):   c2::u32 raw.color.matrix = 0
+D/CCodecConfig( 6137):   c2::u32 raw.color.primaries = 0
+D/CCodecConfig( 6137):   c2::u32 raw.color.range = 2
+D/CCodecConfig( 6137):   c2::u32 raw.color.transfer = 0
+D/CCodecConfig( 6137):   c2::u32 raw.max-size.height = 240
+D/CCodecConfig( 6137):   c2::u32 raw.max-size.width = 320
+D/CCodecConfig( 6137):   c2::u32 raw.pixel-format.value = 35
+D/CCodecConfig( 6137):   c2::i32 raw.rotation.flip = 0
+D/CCodecConfig( 6137):   c2::i32 raw.rotation.value = 0
+D/CCodecConfig( 6137):   c2::u32 raw.sar.height = 1
+D/CCodecConfig( 6137):   c2::u32 raw.sar.width = 1
+W/ColorUtils( 6137): expected specified color aspects (2:0:0:0)
+D/AAudio  ( 6137): AAudioStream_requestStart(s#1) called --------------
+D/AAudioStream( 6137): setState(s#1) from 2 to 3
+I/MediaCodec( 6137): MediaCodec will operate in async mode
+D/AudioStreamLegacy( 6137): onAudioDeviceUpdate() devices 2 => 2
+D/AAudio  ( 6137): AAudioStream_requestStart(s#1) returned 0 ---------
+D/AAudioStream( 6137): setState(s#1) from 3 to 4
+E/MediaCodec( 6137): Media Quality Service not found.
+D/SurfaceUtils( 6137): connecting to surface 0x7814ec55b360, reason connectToSurface
+I/MediaCodec( 6137): [c2.goldfish.vp9.decoder] setting surface generation to 6284291
+D/SurfaceUtils( 6137): disconnecting from surface 0x7814ec55b360, reason connectToSurface(reconnect)
+D/SurfaceUtils( 6137): connecting to surface 0x7814ec55b350, reason connectToSurface(reconnect-with-listener)
+D/CCodec  ( 6137): [c2.goldfish.vp9.decoder] buffers are bound to CCodec for this session
+D/CCodecConfig( 6137): no c2 equivalents for native-window
+D/CCodecConfig( 6137): no c2 equivalents for native-window-generation
+D/CCodecConfig( 6137): no c2 equivalents for flags
+D/CCodecConfig( 6137): config failed => CORRUPTED
+D/CCodecConfig( 6137): c2 config diff is   c2::u32 raw.max-size.height = 640
+D/CCodecConfig( 6137):   c2::u32 raw.max-size.width = 360
+D/CCodecConfig( 6137):   c2::u32 raw.size.height = 640
+D/CCodecConfig( 6137):   c2::u32 raw.size.width = 360
+W/Codec2Client( 6137): query -- param skipped: index = 1107298332.
+D/CCodec  ( 6137): client requested max input size 153600, which is smaller than what component recommended (6291456); overriding with component recommendation.
+W/CCodec  ( 6137): This behavior is subject to change. It is recommended that app developers double check whether the requested max input size is in reasonable range.
+D/CCodec  ( 6137): encoding statistics level = 0
+D/CCodec  ( 6137): setup formats input: AMessage(what = 0x00000000) = {
+D/CCodec  ( 6137):   int32_t height = 640
+D/CCodec  ( 6137):   int32_t level = 256
+D/CCodec  ( 6137):   int32_t max-input-size = 6291456
+D/CCodec  ( 6137):   string mime = "video/x-vnd.on2.vp9"
+D/CCodec  ( 6137):   int32_t profile = 1
+D/CCodec  ( 6137):   int32_t width = 360
+D/CCodec  ( 6137):   Rect crop(0, 0, 359, 639)
+D/CCodec  ( 6137): }
+D/CCodec  ( 6137): setup formats output: AMessage(what = 0x00000000) = {
+D/CCodec  ( 6137):   int32_t android._color-format = 2135033992
+D/CCodec  ( 6137):   int32_t android._video-scaling = 1
+D/CCodec  ( 6137):   int32_t rotation-degrees = 0
+D/CCodec  ( 6137):   int32_t color-standard = 4
+D/CCodec  ( 6137):   int32_t color-range = 2
+D/CCodec  ( 6137):   int32_t color-transfer = 3
+D/CCodec  ( 6137):   int32_t sar-height = 1
+D/CCodec  ( 6137):   int32_t sar-width = 1
+D/CCodec  ( 6137):   Rect crop(0, 0, 359, 639)
+D/CCodec  ( 6137):   int32_t width = 360
+D/CCodec  ( 6137):   Buffer hdr10-plus-info = {
+D/CCodec  ( 6137):   }
+D/CCodec  ( 6137):   int32_t height = 640
+D/CCodec  ( 6137):   int32_t max-height = 640
+D/CCodec  ( 6137):   int32_t max-width = 360
+D/CCodec  ( 6137):   string mime = "video/raw"
+D/CCodec  ( 6137):   int32_t android._dataspace = 259
+D/CCodec  ( 6137):   int32_t color-format = 2130708361
+D/CCodec  ( 6137): }
+I/CCodecConfig( 6137): query failed after returning 13 values (BAD_INDEX)
+D/MediaCodec( 6137): keep callback message for reclaim
+W/Codec2Client( 6137): query -- param skipped: index = 1342179345.
+W/Codec2Client( 6137): query -- param skipped: index = 2415921170.
+W/Codec2Client( 6137): query -- param skipped: index = 2684356609.
+D/CCodecBufferChannel( 6137): [c2.goldfish.vp9.decoder#88] Created input block pool with allocatorID 16 => poolID 20 - OK (0)
+D/CCodecBufferChannel( 6137): [c2.goldfish.vp9.decoder#88] Query output surface allocator returned 0 params => BAD_INDEX (6)
+I/CCodecBufferChannel( 6137): [c2.goldfish.vp9.decoder#88] Created output block pool with allocatorID 18 => poolID 18 - OK
+D/CCodecBufferChannel( 6137): [c2.goldfish.vp9.decoder#88] Configured output block pool ids 18 => OK
+D/Codec2-OutputBufferQueue( 6137): remote graphic buffer migration 0/0
+D/Codec2Client( 6137): setOutputSurface -- failed to set consumer usage (6/BAD_INDEX)
+D/Codec2Client( 6137): setOutputSurface -- generation=6284291 consumer usage=0x900
+D/Codec2Client( 6137): Surface configure completed
+D/BufferPoolAccessor2.0( 6137): bufferpool2 0x78153c5c7148 : 0(0 size) total buffers - 0(0 size) used buffers - 10/14 (recycle/alloc) - 4/20 (fetch/transfer)
+D/BufferPoolAccessor2.0( 6137): Destruction - bufferpool2 0x78153c5c7148 cached: 0/0M, 0/0% in use; allocs: 14, 71% recycled; transfers: 20, 80% unfetched
+D/CCodecConfig( 6137): c2 config diff is   c2::u32 raw.crop.height = 640
+D/CCodecConfig( 6137):   c2::u32 raw.crop.left = 0
+D/CCodecConfig( 6137):   c2::u32 raw.crop.top = 0
+D/CCodecConfig( 6137):   c2::u32 raw.crop.width = 360
+I/DynamiteModule( 6137): Considering local module com.google.android.gms.ads.dynamite:0 and remote module com.google.android.gms.ads.dynamite:260480602
+I/DynamiteModule( 6137): Selected remote version of com.google.android.gms.ads.dynamite, version >= 260480602
+I/mzsh.tiles_club( 6137): AssetManager2(0x78157c4f53f8) locale list changing from [] to [en-US]
+I/mzsh.tiles_club( 6137): AssetManager2(0x78157c4f2b58) locale list changing from [] to [en-US]
+I/mzsh.tiles_club( 6137): AssetManager2(0x78157c4f9278) locale list changing from [] to [en-US]
+D/AAudio  ( 6137): AAudioStream_requestStop(s#1) called
+D/AAudioStream( 6137): setState(s#1) from 4 to 9
+D/AudioTrack( 6137): stop(18): called with 89977 frames delivered
+D/AAudioStream( 6137): setState(s#1) from 9 to 10
+I/Choreographer( 6137): Skipped 33 frames!  The application may be doing too much work on its main thread.
+W/chromium( 6137): [WARNING:sync_reader.cc(148)] ASR: No room in socket buffer.: Broken pipe (32)
+W/cr_MediaCodecBridge( 6137): Releasing: c2.goldfish.vp9.decoder
+D/SurfaceUtils( 6137): connecting to surface 0x7814ec550c00, reason connectToSurface
+I/MediaCodec( 6137): [c2.goldfish.vp9.decoder] setting surface generation to 6284292
+D/SurfaceUtils( 6137): disconnecting from surface 0x7814ec550c00, reason connectToSurface(reconnect)
+D/SurfaceUtils( 6137): connecting to surface 0x7814ec550bf0, reason connectToSurface(reconnect-with-listener)
+D/Codec2-OutputBufferQueue( 6137): remote graphic buffer migration 4/4
+D/Codec2Client( 6137): setOutputSurface -- failed to set consumer usage (6/BAD_INDEX)
+D/Codec2Client( 6137): setOutputSurface -- generation=6284292 consumer usage=0x900
+D/Codec2Client( 6137): Surface configure completed
+D/SurfaceUtils( 6137): disconnecting from surface 0x7814ec55b360, reason disconnectFromSurface
+D/CCodecBufferChannel( 6137): [c2.goldfish.vp9.decoder#88] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.goldfish.vp9.decoder#88] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.goldfish.vp9.decoder#88] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.goldfish.vp9.decoder#88] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.goldfish.vp9.decoder#88] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.goldfish.vp9.decoder#88] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.goldfish.vp9.decoder#88] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.goldfish.vp9.decoder#88] MediaCodec discarded an unknown buffer
+I/hw-BpHwBinder( 6137): onLastStrongRef automatically unlinking death recipients
+D/SurfaceUtils( 6137): disconnecting from surface 0x7814ec550c00, reason disconnectFromSurface
+W/cr_MediaCodecBridge( 6137): Codec released
+D/BufferPoolAccessor2.0( 6137): evictor expired: 1, evicted: 0
+D/AAudio  ( 6137): AAudioStream_requestStop(s#1) called
+D/AAudio  ( 6137): AAudioStream_close(s#1) called ---------------
+D/AAudioStream( 6137): setState(s#1) from 10 to 11
+D/AAudioStream( 6137): setState(s#1) from 11 to 12
+D/AAudioStream( 6137): ~AudioStream(s#1) mPlayerBase strongCount = 2
+D/AAudio  ( 6137): AAudioStream_close(s#1) returned 0 ---------
+D/BufferPoolAccessor2.0( 6137): bufferpool2 0x78153c5b72e8 : 0(0 size) total buffers - 0(0 size) used buffers - 9/13 (recycle/alloc) - 4/18 (fetch/transfer)
+D/BufferPoolAccessor2.0( 6137): evictor expired: 1, evicted: 1
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.CACHE
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/mzsh.tiles_club( 6137): Compiler allocated 4572KB to compile void m84.bfm.a(byte[], byte[])
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+I/mzsh.tiles_club( 6137): Background concurrent mark compact GC freed 11MB AllocSpace bytes, 1(1156KB) LOS objects, 49% free, 10167KB/19MB, paused 24.059ms,77.431ms total 6.565s
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/InsetsController( 6137): hide(ime(), fromIme=false)
+I/ImeTracker( 6137): com.rmzsh.tiles_club:63af71af: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+D/InsetsController( 6137): hide(ime(), fromIme=false)
+I/ImeTracker( 6137): com.rmzsh.tiles_club:4bd621f6: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+D/InsetsController( 6137): hide(ime(), fromIme=false)
+I/ImeTracker( 6137): com.rmzsh.tiles_club:32eef7e5: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@d8f14d3
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@dd30011
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@b026576
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@a335777
+I/Ads     ( 6137): Ad failed to load : 3
+D/VRI[MainActivity]( 6137): visibilityChanged oldVisibility=true newVisibility=false
+D/MediaCodecList( 6137): codecHandlesFormat: no format, so no extra checks
+I/Choreographer( 6137): Skipped 67 frames!  The application may be doing too much work on its main thread.
+D/CCodec  ( 6137): allocate(c2.android.raw.decoder)
+W/mzsh.tiles_club( 6137): Verification of void androidx.arch.core.internal.SafeIterableMap$ListIterator.<init>(androidx.arch.core.internal.SafeIterableMap$Entry, androidx.arch.core.internal.SafeIterableMap$Entry) took 100.011ms (79.99 bytecodes/s) (0B arena alloc)
+I/CCodec  ( 6137): setting up 'default' as default (vendor) store
+W/mzsh.tiles_club( 6137): Verification of androidx.arch.core.internal.SafeIterableMap$Entry androidx.arch.core.internal.SafeIterableMap$ListIterator.nextNode() took 133.972ms (149.28 bytecodes/s) (0B arena alloc)
+D/BufferPoolAccessor2.0( 6137): bufferpool2 0x78153c58cfa8 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 1/2 (fetch/transfer)
+D/BufferPoolAccessor2.0( 6137): Destruction - bufferpool2 0x78153c58cfa8 cached: 0/0M, 0/0% in use; allocs: 5, 0% recycled; transfers: 2, 50% unfetched
+I/CCodec  ( 6137): Created component [c2.android.raw.decoder] for [c2.android.raw.decoder]
+D/CCodecConfig( 6137): read media type: audio/raw
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.max-count.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.subscribed-indices.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: input.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.buffers.pool-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.pool-ids.values
+I/CCodecConfig( 6137): query failed after returning 9 values (BAD_INDEX)
+D/CCodecConfig( 6137): c2 config diff is Dict {
+D/CCodecConfig( 6137):   c2::u32 coded.bitrate.value = 64000
+D/CCodecConfig( 6137):   c2::u32 input.buffers.max-size.value = 65536
+D/CCodecConfig( 6137):   c2::u32 input.delay.value = 0
+D/CCodecConfig( 6137):   string input.media-type.value = "audio/raw"
+D/CCodecConfig( 6137):   c2::u32 output.large-frame.max-size = 0
+D/CCodecConfig( 6137):   c2::u32 output.large-frame.threshold-size = 0
+D/CCodecConfig( 6137):   string output.media-type.value = "audio/raw"
+D/CCodecConfig( 6137):   c2::u32 raw.channel-count.value = 2
+D/CCodecConfig( 6137):   c2::u32 raw.pcm-encoding.value = 0
+D/CCodecConfig( 6137):   c2::u32 raw.sample-rate.value = 44100
+D/CCodecConfig( 6137): }
+E/MediaCodec( 6137): Media Quality Service not found.
+D/CCodec  ( 6137): [c2.android.raw.decoder] buffers are bound to CCodec for this session
+D/CCodecConfig( 6137): no c2 equivalents for durationUs
+D/CCodecConfig( 6137): no c2 equivalents for track-id
+D/CCodecConfig( 6137): no c2 equivalents for bits-per-sample
+D/CCodecConfig( 6137): no c2 equivalents for flags
+D/CCodecConfig( 6137): c2 config diff is   c2::u32 raw.channel-count.value = 1
+W/Codec2Client( 6137): query -- param skipped: index = 1107298332.
+D/CCodec  ( 6137): encoding statistics level = 0
+D/CCodec  ( 6137): setup formats input: AMessage(what = 0x00000000) = {
+D/CCodec  ( 6137):   int32_t android._codec-pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t bitrate = 64000
+D/CCodec  ( 6137):   int32_t channel-count = 1
+D/CCodec  ( 6137):   int32_t max-input-size = 65536
+D/CCodec  ( 6137):   string mime = "audio/raw"
+D/CCodec  ( 6137):   int32_t pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t sample-rate = 44100
+D/CCodec  ( 6137): }
+D/CCodec  ( 6137): setup formats output: AMessage(what = 0x00000000) = {
+D/CCodec  ( 6137):   int32_t android._codec-pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t buffer-batch-max-output-size = 0
+D/CCodec  ( 6137):   int32_t buffer-batch-threshold-output-size = 0
+D/CCodec  ( 6137):   int32_t channel-count = 1
+D/CCodec  ( 6137):   string mime = "audio/raw"
+D/CCodec  ( 6137):   int32_t pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t sample-rate = 44100
+D/CCodec  ( 6137):   int32_t channel-mask = 0
+D/CCodec  ( 6137):   int32_t android._config-pcm-encoding = 2
+D/CCodec  ( 6137): }
+I/CCodecConfig( 6137): query failed after returning 9 values (BAD_INDEX)
+E/mzsh.tiles_club( 6137): Failed to query component interface for required system resources: 6
+W/Codec2Client( 6137): query -- param skipped: index = 1342179345.
+W/Codec2Client( 6137): query -- param skipped: index = 2415921170.
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#36] Created input block pool with allocatorID 16 => poolID 21 - OK (0)
+I/CCodecBufferChannel( 6137): [c2.android.raw.decoder#36] Created output block pool with allocatorID 16 => poolID 41 - OK
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#36] Configured output block pool ids 41 => OK
+I/Choreographer( 6137): Skipped 154 frames!  The application may be doing too much work on its main thread.
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#36] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#36] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#36] MediaCodec discarded an unknown buffer
+I/hw-BpHwBinder( 6137): onLastStrongRef automatically unlinking death recipients
+D/BufferPoolAccessor2.0( 6137): evictor expired: 1, evicted: 0
+D/BufferPoolAccessor2.0( 6137): bufferpool2 0x78153c59fc48 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 1/2 (fetch/transfer)
+D/BufferPoolAccessor2.0( 6137): evictor expired: 1, evicted: 1
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.CACHE
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+I/mzsh.tiles_club( 6137): Background concurrent mark compact GC freed 10166KB AllocSpace bytes, 2(104KB) LOS objects, 49% free, 10MB/20MB, paused 18.750ms,63.197ms total 3.455s
+D/mzsh.tiles_club( 6137): PlayerBase::~PlayerBase()
+D/ViewRootImpl( 6137): Skipping stats log for color mode
+D/InsetsController( 6137): hide(ime(), fromIme=false)
+I/ImeTracker( 6137): com.rmzsh.tiles_club:f828b19b: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+D/BufferPoolAccessor2.0( 6137): bufferpool2 0x78153c59fc48 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 1/2 (fetch/transfer)
+D/BufferPoolAccessor2.0( 6137): Destruction - bufferpool2 0x78153c59fc48 cached: 0/0M, 0/0% in use; allocs: 5, 0% recycled; transfers: 2, 50% unfetched
+D/BufferPoolAccessor2.0( 6137): evictor expired: 1, evicted: 0
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@98cafe4
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@48690de
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@72382bf
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@aaf0d8c
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@8f19cd5
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@e66dcea
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@178bdb
+D/MediaCodecList( 6137): codecHandlesFormat: no format, so no extra checks
+D/CCodec  ( 6137): allocate(c2.android.raw.decoder)
+I/CCodec  ( 6137): setting up 'default' as default (vendor) store
+I/CCodec  ( 6137): Created component [c2.android.raw.decoder] for [c2.android.raw.decoder]
+D/CCodecConfig( 6137): read media type: audio/raw
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.max-count.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.subscribed-indices.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: input.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.buffers.pool-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.pool-ids.values
+I/CCodecConfig( 6137): query failed after returning 9 values (BAD_INDEX)
+D/CCodecConfig( 6137): c2 config diff is Dict {
+D/CCodecConfig( 6137):   c2::u32 coded.bitrate.value = 64000
+D/CCodecConfig( 6137):   c2::u32 input.buffers.max-size.value = 65536
+D/CCodecConfig( 6137):   c2::u32 input.delay.value = 0
+D/CCodecConfig( 6137):   string input.media-type.value = "audio/raw"
+D/CCodecConfig( 6137):   c2::u32 output.large-frame.max-size = 0
+D/CCodecConfig( 6137):   c2::u32 output.large-frame.threshold-size = 0
+D/CCodecConfig( 6137):   string output.media-type.value = "audio/raw"
+D/CCodecConfig( 6137):   c2::u32 raw.channel-count.value = 2
+D/CCodecConfig( 6137):   c2::u32 raw.pcm-encoding.value = 0
+D/CCodecConfig( 6137):   c2::u32 raw.sample-rate.value = 44100
+D/CCodecConfig( 6137): }
+E/MediaCodec( 6137): Media Quality Service not found.
+D/CCodec  ( 6137): [c2.android.raw.decoder] buffers are bound to CCodec for this session
+D/CCodecConfig( 6137): no c2 equivalents for durationUs
+D/CCodecConfig( 6137): no c2 equivalents for track-id
+D/CCodecConfig( 6137): no c2 equivalents for bits-per-sample
+D/CCodecConfig( 6137): no c2 equivalents for flags
+D/CCodecConfig( 6137): c2 config diff is   c2::u32 raw.channel-count.value = 1
+W/Codec2Client( 6137): query -- param skipped: index = 1107298332.
+D/CCodec  ( 6137): encoding statistics level = 0
+D/CCodec  ( 6137): setup formats input: AMessage(what = 0x00000000) = {
+D/CCodec  ( 6137):   int32_t android._codec-pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t bitrate = 64000
+D/CCodec  ( 6137):   int32_t channel-count = 1
+D/CCodec  ( 6137):   int32_t max-input-size = 65536
+D/CCodec  ( 6137):   string mime = "audio/raw"
+D/CCodec  ( 6137):   int32_t pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t sample-rate = 44100
+D/CCodec  ( 6137): }
+D/CCodec  ( 6137): setup formats output: AMessage(what = 0x00000000) = {
+D/CCodec  ( 6137):   int32_t android._codec-pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t buffer-batch-max-output-size = 0
+D/CCodec  ( 6137):   int32_t buffer-batch-threshold-output-size = 0
+D/CCodec  ( 6137):   int32_t channel-count = 1
+D/CCodec  ( 6137):   string mime = "audio/raw"
+D/CCodec  ( 6137):   int32_t pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t sample-rate = 44100
+D/CCodec  ( 6137):   int32_t channel-mask = 0
+D/CCodec  ( 6137):   int32_t android._config-pcm-encoding = 2
+D/CCodec  ( 6137): }
+I/CCodecConfig( 6137): query failed after returning 9 values (BAD_INDEX)
+E/mzsh.tiles_club( 6137): Failed to query component interface for required system resources: 6
+W/Codec2Client( 6137): query -- param skipped: index = 1342179345.
+W/Codec2Client( 6137): query -- param skipped: index = 2415921170.
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#897] Created input block pool with allocatorID 16 => poolID 22 - OK (0)
+I/CCodecBufferChannel( 6137): [c2.android.raw.decoder#897] Created output block pool with allocatorID 16 => poolID 49 - OK
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#897] Configured output block pool ids 49 => OK
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#897] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#897] MediaCodec discarded an unknown buffer
+I/hw-BpHwBinder( 6137): onLastStrongRef automatically unlinking death recipients
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/BufferPoolAccessor2.0( 6137): bufferpool2 0x78153c5782a8 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 1/2 (fetch/transfer)
+D/BufferPoolAccessor2.0( 6137): evictor expired: 1, evicted: 1
+I/mzsh.tiles_club( 6137): Thread[2,tid=6157,WaitingInMainSignalCatcherLoop,Thread*=0x78159c4bb6f0,peer=0x2001648,"Signal Catcher"]: reacting to signal 3
+I/mzsh.tiles_club( 6137): 
+I/libc    ( 6137): Requested dump for pid 6137 (mzsh.tiles_club)
+I/mzsh.tiles_club( 6137): Wrote stack traces to tombstoned
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/mzsh.tiles_club( 6137): Background concurrent mark compact GC freed 10MB AllocSpace bytes, 8(160KB) LOS objects, 49% free, 9894KB/19MB, paused 8.255ms,70.418ms total 484.807ms
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+I/mzsh.tiles_club( 6137): Background concurrent mark compact GC freed 9754KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9858KB/19MB, paused 7.820ms,13.341ms total 173.465ms
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/mzsh.tiles_club( 6137): Background concurrent mark compact GC freed 9788KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 10014KB/19MB, paused 8.439ms,8.691ms total 515.286ms
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+I/mzsh.tiles_club( 6137): Background concurrent mark compact GC freed 9926KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 9934KB/19MB, paused 7.724ms,15.642ms total 177.069ms
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+I/mzsh.tiles_club( 6137): Background concurrent mark compact GC freed 9748KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 10102KB/19MB, paused 8.403ms,8.425ms total 194.203ms
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+W/mzsh.tiles_club( 6137): Suspending all threads took: 18.543ms
+I/mzsh.tiles_club( 6137): Background concurrent mark compact GC freed 10MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 10MB/20MB, paused 37.399ms,12.556ms total 269.416ms
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+I/mzsh.tiles_club( 6137): Background concurrent mark compact GC freed 10020KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 10098KB/19MB, paused 6.476ms,11.406ms total 109.930ms
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+I/mzsh.tiles_club( 6137): Background concurrent mark compact GC freed 9932KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 10142KB/19MB, paused 9.224ms,16.564ms total 191.379ms
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/mzsh.tiles_club( 6137): Background concurrent mark compact GC freed 10MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 10MB/20MB, paused 19.592ms,20.340ms total 438.873ms
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/InsetsController( 6137): hide(ime(), fromIme=false)
+I/ImeTracker( 6137): com.rmzsh.tiles_club:10afb9e5: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+D/InsetsController( 6137): hide(ime(), fromIme=false)
+I/ImeTracker( 6137): com.rmzsh.tiles_club:c3849012: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@e3c3151
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@a3e91e1
+D/InsetsController( 6137): hide(ime(), fromIme=false)
+I/ImeTracker( 6137): com.rmzsh.tiles_club:c3db4eb2: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@21cdb06
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@da945c7
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@33f87f4
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@8316b1d
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@11ba192
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@cea7763
+D/MediaCodecList( 6137): codecHandlesFormat: no format, so no extra checks
+D/CCodec  ( 6137): allocate(c2.android.raw.decoder)
+Another exception was thrown: Text shadow blur radius should be non-negative.
+I/CCodec  ( 6137): setting up 'default' as default (vendor) store
+Another exception was thrown: Text shadow blur radius should be non-negative.
+Another exception was thrown: A RenderFlex overflowed by 199867 pixels on the right.
+D/BufferPoolAccessor2.0( 6137): bufferpool2 0x78153c5782a8 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 1/2 (fetch/transfer)
+D/BufferPoolAccessor2.0( 6137): Destruction - bufferpool2 0x78153c5782a8 cached: 0/0M, 0/0% in use; allocs: 5, 0% recycled; transfers: 2, 50% unfetched
+I/CCodec  ( 6137): Created component [c2.android.raw.decoder] for [c2.android.raw.decoder]
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@9c72f60
+D/CCodecConfig( 6137): read media type: audio/raw
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.max-count.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.subscribed-indices.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: input.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.buffers.pool-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.pool-ids.values
+I/CCodecConfig( 6137): query failed after returning 9 values (BAD_INDEX)
+D/CCodecConfig( 6137): c2 config diff is Dict {
+D/CCodecConfig( 6137):   c2::u32 coded.bitrate.value = 64000
+D/CCodecConfig( 6137):   c2::u32 input.buffers.max-size.value = 65536
+D/CCodecConfig( 6137):   c2::u32 input.delay.value = 0
+D/CCodecConfig( 6137):   string input.media-type.value = "audio/raw"
+D/CCodecConfig( 6137):   c2::u32 output.large-frame.max-size = 0
+D/CCodecConfig( 6137):   c2::u32 output.large-frame.threshold-size = 0
+D/CCodecConfig( 6137):   string output.media-type.value = "audio/raw"
+D/CCodecConfig( 6137):   c2::u32 raw.channel-count.value = 2
+D/CCodecConfig( 6137):   c2::u32 raw.pcm-encoding.value = 0
+D/CCodecConfig( 6137):   c2::u32 raw.sample-rate.value = 44100
+D/CCodecConfig( 6137): }
+E/MediaCodec( 6137): Media Quality Service not found.
+D/CCodec  ( 6137): [c2.android.raw.decoder] buffers are bound to CCodec for this session
+D/CCodecConfig( 6137): no c2 equivalents for durationUs
+D/CCodecConfig( 6137): no c2 equivalents for track-id
+D/CCodecConfig( 6137): no c2 equivalents for bits-per-sample
+D/CCodecConfig( 6137): no c2 equivalents for flags
+D/CCodecConfig( 6137): c2 config diff is   c2::u32 raw.channel-count.value = 1
+W/Codec2Client( 6137): query -- param skipped: index = 1107298332.
+D/CCodec  ( 6137): encoding statistics level = 0
+D/CCodec  ( 6137): setup formats input: AMessage(what = 0x00000000) = {
+D/CCodec  ( 6137):   int32_t android._codec-pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t bitrate = 64000
+D/CCodec  ( 6137):   int32_t channel-count = 1
+D/CCodec  ( 6137):   int32_t max-input-size = 65536
+D/CCodec  ( 6137):   string mime = "audio/raw"
+D/CCodec  ( 6137):   int32_t pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t sample-rate = 44100
+D/CCodec  ( 6137): }
+D/CCodec  ( 6137): setup formats output: AMessage(what = 0x00000000) = {
+D/CCodec  ( 6137):   int32_t android._codec-pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t buffer-batch-max-output-size = 0
+D/CCodec  ( 6137):   int32_t buffer-batch-threshold-output-size = 0
+D/CCodec  ( 6137):   int32_t channel-count = 1
+D/CCodec  ( 6137):   string mime = "audio/raw"
+D/CCodec  ( 6137):   int32_t pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t sample-rate = 44100
+D/CCodec  ( 6137):   int32_t channel-mask = 0
+D/CCodec  ( 6137):   int32_t android._config-pcm-encoding = 2
+D/CCodec  ( 6137): }
+I/CCodecConfig( 6137): query failed after returning 9 values (BAD_INDEX)
+E/mzsh.tiles_club( 6137): Failed to query component interface for required system resources: 6
+W/Codec2Client( 6137): query -- param skipped: index = 1342179345.
+W/Codec2Client( 6137): query -- param skipped: index = 2415921170.
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#440] Created input block pool with allocatorID 16 => poolID 23 - OK (0)
+I/CCodecBufferChannel( 6137): [c2.android.raw.decoder#440] Created output block pool with allocatorID 16 => poolID 51 - OK
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#440] Configured output block pool ids 51 => OK
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#440] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#440] MediaCodec discarded an unknown buffer
+I/hw-BpHwBinder( 6137): onLastStrongRef automatically unlinking death recipients
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@3ce44de
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@e9572c3
+D/MediaCodecList( 6137): codecHandlesFormat: no format, so no extra checks
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@46b7740
+D/CCodec  ( 6137): allocate(c2.android.raw.decoder)
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@b977679
+I/CCodec  ( 6137): setting up 'default' as default (vendor) store
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@cd2781f
+I/CCodec  ( 6137): Created component [c2.android.raw.decoder] for [c2.android.raw.decoder]
+D/CCodecConfig( 6137): read media type: audio/raw
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.max-count.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.subscribed-indices.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: input.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.buffers.pool-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.pool-ids.values
+I/CCodecConfig( 6137): query failed after returning 9 values (BAD_INDEX)
+D/CCodecConfig( 6137): c2 config diff is Dict {
+D/CCodecConfig( 6137):   c2::u32 coded.bitrate.value = 64000
+D/CCodecConfig( 6137):   c2::u32 input.buffers.max-size.value = 65536
+D/CCodecConfig( 6137):   c2::u32 input.delay.value = 0
+D/CCodecConfig( 6137):   string input.media-type.value = "audio/raw"
+D/CCodecConfig( 6137):   c2::u32 output.large-frame.max-size = 0
+D/CCodecConfig( 6137):   c2::u32 output.large-frame.threshold-size = 0
+D/CCodecConfig( 6137):   string output.media-type.value = "audio/raw"
+D/CCodecConfig( 6137):   c2::u32 raw.channel-count.value = 2
+D/CCodecConfig( 6137):   c2::u32 raw.pcm-encoding.value = 0
+D/CCodecConfig( 6137):   c2::u32 raw.sample-rate.value = 44100
+D/CCodecConfig( 6137): }
+E/MediaCodec( 6137): Media Quality Service not found.
+D/CCodec  ( 6137): [c2.android.raw.decoder] buffers are bound to CCodec for this session
+D/CCodecConfig( 6137): no c2 equivalents for durationUs
+D/CCodecConfig( 6137): no c2 equivalents for track-id
+D/CCodecConfig( 6137): no c2 equivalents for bits-per-sample
+D/CCodecConfig( 6137): no c2 equivalents for flags
+D/CCodecConfig( 6137): c2 config diff is   c2::u32 raw.channel-count.value = 1
+W/Codec2Client( 6137): query -- param skipped: index = 1107298332.
+D/CCodec  ( 6137): encoding statistics level = 0
+D/CCodec  ( 6137): setup formats input: AMessage(what = 0x00000000) = {
+D/CCodec  ( 6137):   int32_t android._codec-pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t bitrate = 64000
+D/CCodec  ( 6137):   int32_t channel-count = 1
+D/CCodec  ( 6137):   int32_t max-input-size = 65536
+D/CCodec  ( 6137):   string mime = "audio/raw"
+D/CCodec  ( 6137):   int32_t pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t sample-rate = 44100
+D/CCodec  ( 6137): }
+D/CCodec  ( 6137): setup formats output: AMessage(what = 0x00000000) = {
+D/CCodec  ( 6137):   int32_t android._codec-pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t buffer-batch-max-output-size = 0
+D/CCodec  ( 6137):   int32_t buffer-batch-threshold-output-size = 0
+D/CCodec  ( 6137):   int32_t channel-count = 1
+D/CCodec  ( 6137):   string mime = "audio/raw"
+D/CCodec  ( 6137):   int32_t pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t sample-rate = 44100
+D/CCodec  ( 6137):   int32_t channel-mask = 0
+D/CCodec  ( 6137):   int32_t android._config-pcm-encoding = 2
+D/CCodec  ( 6137): }
+I/CCodecConfig( 6137): query failed after returning 9 values (BAD_INDEX)
+E/mzsh.tiles_club( 6137): Failed to query component interface for required system resources: 6
+W/Codec2Client( 6137): query -- param skipped: index = 1342179345.
+W/Codec2Client( 6137): query -- param skipped: index = 2415921170.
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#773] Created input block pool with allocatorID 16 => poolID 24 - OK (0)
+I/CCodecBufferChannel( 6137): [c2.android.raw.decoder#773] Created output block pool with allocatorID 16 => poolID 53 - OK
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#773] Configured output block pool ids 53 => OK
+I/Ads     ( 6137): Ad failed to load : 3
+D/BufferPoolAccessor2.0( 6137): evictor expired: 1, evicted: 0
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#773] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#773] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#773] MediaCodec discarded an unknown buffer
+I/hw-BpHwBinder( 6137): onLastStrongRef automatically unlinking death recipients
+I/mzsh.tiles_club( 6137): Background concurrent mark compact GC freed 9963KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 10MB/20MB, paused 9.868ms,12.196ms total 316.551ms
+D/BufferPoolAccessor2.0( 6137): bufferpool2 0x78153c9c04a8 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 1/2 (fetch/transfer)
+D/BufferPoolAccessor2.0( 6137): evictor expired: 1, evicted: 1
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@2c7fbe
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@f2cd9ca
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@cb0773b
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@e18ee58
+D/MediaCodecList( 6137): codecHandlesFormat: no format, so no extra checks
+D/BufferPoolAccessor2.0( 6137): bufferpool2 0x78153c688c08 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 1/2 (fetch/transfer)
+D/BufferPoolAccessor2.0( 6137): evictor expired: 1, evicted: 1
+D/CCodec  ( 6137): allocate(c2.android.raw.decoder)
+I/CCodec  ( 6137): setting up 'default' as default (vendor) store
+D/BufferPoolAccessor2.0( 6137): Destruction - bufferpool2 0x78153c9c04a8 cached: 0/0M, 0/0% in use; allocs: 5, 0% recycled; transfers: 2, 50% unfetched
+I/CCodec  ( 6137): Created component [c2.android.raw.decoder] for [c2.android.raw.decoder]
+D/CCodecConfig( 6137): read media type: audio/raw
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.max-count.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.subscribed-indices.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: input.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.buffers.pool-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.pool-ids.values
+I/CCodecConfig( 6137): query failed after returning 9 values (BAD_INDEX)
+D/CCodecConfig( 6137): c2 config diff is Dict {
+D/CCodecConfig( 6137):   c2::u32 coded.bitrate.value = 64000
+D/CCodecConfig( 6137):   c2::u32 input.buffers.max-size.value = 65536
+D/CCodecConfig( 6137):   c2::u32 input.delay.value = 0
+D/CCodecConfig( 6137):   string input.media-type.value = "audio/raw"
+D/CCodecConfig( 6137):   c2::u32 output.large-frame.max-size = 0
+D/CCodecConfig( 6137):   c2::u32 output.large-frame.threshold-size = 0
+D/CCodecConfig( 6137):   string output.media-type.value = "audio/raw"
+D/CCodecConfig( 6137):   c2::u32 raw.channel-count.value = 2
+D/CCodecConfig( 6137):   c2::u32 raw.pcm-encoding.value = 0
+D/CCodecConfig( 6137):   c2::u32 raw.sample-rate.value = 44100
+D/CCodecConfig( 6137): }
+E/MediaCodec( 6137): Media Quality Service not found.
+D/CCodec  ( 6137): [c2.android.raw.decoder] buffers are bound to CCodec for this session
+D/CCodecConfig( 6137): no c2 equivalents for durationUs
+D/CCodecConfig( 6137): no c2 equivalents for track-id
+D/CCodecConfig( 6137): no c2 equivalents for bits-per-sample
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@94c7bb1
+D/CCodecConfig( 6137): no c2 equivalents for flags
+D/CCodecConfig( 6137): c2 config diff is   c2::u32 raw.channel-count.value = 1
+W/Codec2Client( 6137): query -- param skipped: index = 1107298332.
+D/CCodec  ( 6137): encoding statistics level = 0
+D/CCodec  ( 6137): setup formats input: AMessage(what = 0x00000000) = {
+D/CCodec  ( 6137):   int32_t android._codec-pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t bitrate = 64000
+D/CCodec  ( 6137):   int32_t channel-count = 1
+D/CCodec  ( 6137):   int32_t max-input-size = 65536
+D/CCodec  ( 6137):   string mime = "audio/raw"
+D/CCodec  ( 6137):   int32_t pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t sample-rate = 44100
+D/CCodec  ( 6137): }
+D/CCodec  ( 6137): setup formats output: AMessage(what = 0x00000000) = {
+D/CCodec  ( 6137):   int32_t android._codec-pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t buffer-batch-max-output-size = 0
+D/CCodec  ( 6137):   int32_t buffer-batch-threshold-output-size = 0
+D/CCodec  ( 6137):   int32_t channel-count = 1
+D/CCodec  ( 6137):   string mime = "audio/raw"
+D/CCodec  ( 6137):   int32_t pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t sample-rate = 44100
+D/CCodec  ( 6137):   int32_t channel-mask = 0
+D/CCodec  ( 6137):   int32_t android._config-pcm-encoding = 2
+D/CCodec  ( 6137): }
+I/CCodecConfig( 6137): query failed after returning 9 values (BAD_INDEX)
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@9fc21ed
+E/mzsh.tiles_club( 6137): Failed to query component interface for required system resources: 6
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@cfed822
+W/Codec2Client( 6137): query -- param skipped: index = 1342179345.
+W/Codec2Client( 6137): query -- param skipped: index = 2415921170.
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#216] Created input block pool with allocatorID 16 => poolID 25 - OK (0)
+D/BufferPoolAccessor2.0( 6137): Destruction - bufferpool2 0x78153c688c08 cached: 0/0M, 0/0% in use; allocs: 5, 0% recycled; transfers: 2, 50% unfetched
+I/CCodecBufferChannel( 6137): [c2.android.raw.decoder#216] Created output block pool with allocatorID 16 => poolID 55 - OK
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#216] Configured output block pool ids 55 => OK
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#216] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#216] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#216] MediaCodec discarded an unknown buffer
+I/hw-BpHwBinder( 6137): onLastStrongRef automatically unlinking death recipients
+D/MediaCodecList( 6137): codecHandlesFormat: no format, so no extra checks
+D/CCodec  ( 6137): allocate(c2.android.raw.decoder)
+I/CCodec  ( 6137): setting up 'default' as default (vendor) store
+I/CCodec  ( 6137): Created component [c2.android.raw.decoder] for [c2.android.raw.decoder]
+D/CCodecConfig( 6137): read media type: audio/raw
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.max-count.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.subscribed-indices.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: input.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.buffers.pool-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.pool-ids.values
+I/CCodecConfig( 6137): query failed after returning 9 values (BAD_INDEX)
+D/CCodecConfig( 6137): c2 config diff is Dict {
+D/CCodecConfig( 6137):   c2::u32 coded.bitrate.value = 64000
+D/CCodecConfig( 6137):   c2::u32 input.buffers.max-size.value = 65536
+D/CCodecConfig( 6137):   c2::u32 input.delay.value = 0
+D/CCodecConfig( 6137):   string input.media-type.value = "audio/raw"
+D/CCodecConfig( 6137):   c2::u32 output.large-frame.max-size = 0
+D/CCodecConfig( 6137):   c2::u32 output.large-frame.threshold-size = 0
+D/CCodecConfig( 6137):   string output.media-type.value = "audio/raw"
+D/CCodecConfig( 6137):   c2::u32 raw.channel-count.value = 2
+D/CCodecConfig( 6137):   c2::u32 raw.pcm-encoding.value = 0
+D/CCodecConfig( 6137):   c2::u32 raw.sample-rate.value = 44100
+D/CCodecConfig( 6137): }
+E/MediaCodec( 6137): Media Quality Service not found.
+D/CCodec  ( 6137): [c2.android.raw.decoder] buffers are bound to CCodec for this session
+D/CCodecConfig( 6137): no c2 equivalents for durationUs
+D/CCodecConfig( 6137): no c2 equivalents for track-id
+D/CCodecConfig( 6137): no c2 equivalents for bits-per-sample
+D/CCodecConfig( 6137): no c2 equivalents for flags
+D/CCodecConfig( 6137): c2 config diff is   c2::u32 raw.channel-count.value = 1
+W/Codec2Client( 6137): query -- param skipped: index = 1107298332.
+D/CCodec  ( 6137): encoding statistics level = 0
+D/CCodec  ( 6137): setup formats input: AMessage(what = 0x00000000) = {
+D/CCodec  ( 6137):   int32_t android._codec-pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t bitrate = 64000
+D/CCodec  ( 6137):   int32_t channel-count = 1
+D/CCodec  ( 6137):   int32_t max-input-size = 65536
+D/CCodec  ( 6137):   string mime = "audio/raw"
+D/CCodec  ( 6137):   int32_t pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t sample-rate = 44100
+D/CCodec  ( 6137): }
+D/CCodec  ( 6137): setup formats output: AMessage(what = 0x00000000) = {
+D/CCodec  ( 6137):   int32_t android._codec-pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t buffer-batch-max-output-size = 0
+D/CCodec  ( 6137):   int32_t buffer-batch-threshold-output-size = 0
+D/CCodec  ( 6137):   int32_t channel-count = 1
+D/CCodec  ( 6137):   string mime = "audio/raw"
+D/CCodec  ( 6137):   int32_t pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t sample-rate = 44100
+D/CCodec  ( 6137):   int32_t channel-mask = 0
+D/CCodec  ( 6137):   int32_t android._config-pcm-encoding = 2
+D/CCodec  ( 6137): }
+I/CCodecConfig( 6137): query failed after returning 9 values (BAD_INDEX)
+E/mzsh.tiles_club( 6137): Failed to query component interface for required system resources: 6
+W/Codec2Client( 6137): query -- param skipped: index = 1342179345.
+W/Codec2Client( 6137): query -- param skipped: index = 2415921170.
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#331] Created input block pool with allocatorID 16 => poolID 26 - OK (0)
+I/CCodecBufferChannel( 6137): [c2.android.raw.decoder#331] Created output block pool with allocatorID 16 => poolID 57 - OK
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#331] Configured output block pool ids 57 => OK
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#331] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#331] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#331] MediaCodec discarded an unknown buffer
+I/hw-BpHwBinder( 6137): onLastStrongRef automatically unlinking death recipients
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@aa892b3
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@68fa70f
+D/MediaCodecList( 6137): codecHandlesFormat: no format, so no extra checks
+D/CCodec  ( 6137): allocate(c2.android.raw.decoder)
+I/CCodec  ( 6137): setting up 'default' as default (vendor) store
+I/CCodec  ( 6137): Created component [c2.android.raw.decoder] for [c2.android.raw.decoder]
+D/BufferPoolAccessor2.0( 6137): bufferpool2 0x78153c9d4618 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 1/2 (fetch/transfer)
+D/BufferPoolAccessor2.0( 6137): Destruction - bufferpool2 0x78153c9d4618 cached: 0/0M, 0/0% in use; allocs: 5, 0% recycled; transfers: 2, 50% unfetched
+D/CCodecConfig( 6137): read media type: audio/raw
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.max-count.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.subscribed-indices.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: input.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.buffers.pool-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.pool-ids.values
+I/CCodecConfig( 6137): query failed after returning 9 values (BAD_INDEX)
+D/CCodecConfig( 6137): c2 config diff is Dict {
+D/CCodecConfig( 6137):   c2::u32 coded.bitrate.value = 64000
+D/CCodecConfig( 6137):   c2::u32 input.buffers.max-size.value = 65536
+D/CCodecConfig( 6137):   c2::u32 input.delay.value = 0
+D/CCodecConfig( 6137):   string input.media-type.value = "audio/raw"
+D/CCodecConfig( 6137):   c2::u32 output.large-frame.max-size = 0
+D/CCodecConfig( 6137):   c2::u32 output.large-frame.threshold-size = 0
+D/CCodecConfig( 6137):   string output.media-type.value = "audio/raw"
+D/CCodecConfig( 6137):   c2::u32 raw.channel-count.value = 2
+D/CCodecConfig( 6137):   c2::u32 raw.pcm-encoding.value = 0
+D/CCodecConfig( 6137):   c2::u32 raw.sample-rate.value = 44100
+D/CCodecConfig( 6137): }
+E/MediaCodec( 6137): Media Quality Service not found.
+D/CCodec  ( 6137): [c2.android.raw.decoder] buffers are bound to CCodec for this session
+D/CCodecConfig( 6137): no c2 equivalents for durationUs
+D/CCodecConfig( 6137): no c2 equivalents for track-id
+D/CCodecConfig( 6137): no c2 equivalents for bits-per-sample
+D/CCodecConfig( 6137): no c2 equivalents for flags
+D/CCodecConfig( 6137): c2 config diff is   c2::u32 raw.channel-count.value = 1
+W/Codec2Client( 6137): query -- param skipped: index = 1107298332.
+D/CCodec  ( 6137): encoding statistics level = 0
+D/CCodec  ( 6137): setup formats input: AMessage(what = 0x00000000) = {
+D/CCodec  ( 6137):   int32_t android._codec-pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t bitrate = 64000
+D/CCodec  ( 6137):   int32_t channel-count = 1
+D/CCodec  ( 6137):   int32_t max-input-size = 65536
+D/CCodec  ( 6137):   string mime = "audio/raw"
+D/CCodec  ( 6137):   int32_t pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t sample-rate = 44100
+D/CCodec  ( 6137): }
+D/CCodec  ( 6137): setup formats output: AMessage(what = 0x00000000) = {
+D/CCodec  ( 6137):   int32_t android._codec-pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t buffer-batch-max-output-size = 0
+D/CCodec  ( 6137):   int32_t buffer-batch-threshold-output-size = 0
+D/CCodec  ( 6137):   int32_t channel-count = 1
+D/CCodec  ( 6137):   string mime = "audio/raw"
+D/CCodec  ( 6137):   int32_t pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t sample-rate = 44100
+D/CCodec  ( 6137):   int32_t channel-mask = 0
+D/CCodec  ( 6137):   int32_t android._config-pcm-encoding = 2
+D/CCodec  ( 6137): }
+I/CCodecConfig( 6137): query failed after returning 9 values (BAD_INDEX)
+E/mzsh.tiles_club( 6137): Failed to query component interface for required system resources: 6
+W/Codec2Client( 6137): query -- param skipped: index = 1342179345.
+W/Codec2Client( 6137): query -- param skipped: index = 2415921170.
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#487] Created input block pool with allocatorID 16 => poolID 27 - OK (0)
+I/CCodecBufferChannel( 6137): [c2.android.raw.decoder#487] Created output block pool with allocatorID 16 => poolID 59 - OK
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#487] Configured output block pool ids 59 => OK
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#487] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#487] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#487] MediaCodec discarded an unknown buffer
+I/hw-BpHwBinder( 6137): onLastStrongRef automatically unlinking death recipients
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@4aae39c
+D/BufferPoolAccessor2.0( 6137): bufferpool2 0x78153c9bdb08 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 2/4 (fetch/transfer)
+D/BufferPoolAccessor2.0( 6137): evictor expired: 3, evicted: 1
+D/BufferPoolAccessor2.0( 6137): bufferpool2 0x78153c9d5898 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 1/2 (fetch/transfer)
+D/BufferPoolAccessor2.0( 6137): evictor expired: 2, evicted: 1
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+I/mzsh.tiles_club( 6137): Background concurrent mark compact GC freed 9909KB AllocSpace bytes, 6(312KB) LOS objects, 49% free, 10MB/20MB, paused 10.612ms,7.174ms total 193.778ms
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+I/mzsh.tiles_club( 6137): Background concurrent mark compact GC freed 10197KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 10MB/20MB, paused 7.153ms,16.554ms total 128.542ms
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@b97497a
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@a664e84
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@793d66d
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@a95b2a2
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@9769b33
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@73bcef0
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@b246c69
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@9c056ee
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@b75b78f
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@48b3ed0
+I/Ads     ( 6137): Ad failed to load : 3
+Another exception was thrown: Text shadow blur radius should be non-negative.
+Another exception was thrown: Text shadow blur radius should be non-negative.
+I/AudioManager( 6137): dispatching onAudioFocusChange(-1) to android.media.AudioManager@f9e8757xyz.luan.audioplayers.player.FocusManager$$ExternalSyntheticLambda1@14d4ec9
+D/MediaCodecList( 6137): codecHandlesFormat: no format, so no extra checks
+D/CCodec  ( 6137): allocate(c2.android.raw.decoder)
+I/CCodec  ( 6137): setting up 'default' as default (vendor) store
+D/BufferPoolAccessor2.0( 6137): bufferpool2 0x78153c9bdb08 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 2/4 (fetch/transfer)
+D/BufferPoolAccessor2.0( 6137): Destruction - bufferpool2 0x78153c9bdb08 cached: 0/0M, 0/0% in use; allocs: 5, 0% recycled; transfers: 4, 50% unfetched
+D/BufferPoolAccessor2.0( 6137): bufferpool2 0x78153c9d5898 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 1/2 (fetch/transfer)
+D/BufferPoolAccessor2.0( 6137): Destruction - bufferpool2 0x78153c9d5898 cached: 0/0M, 0/0% in use; allocs: 5, 0% recycled; transfers: 2, 50% unfetched
+I/CCodec  ( 6137): Created component [c2.android.raw.decoder] for [c2.android.raw.decoder]
+D/CCodecConfig( 6137): read media type: audio/raw
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.max-count.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.subscribed-indices.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: input.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.allocator-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: output.buffers.pool-ids.values
+D/ReflectedParamUpdater( 6137): extent() != 1 for single value type: algo.buffers.pool-ids.values
+I/CCodecConfig( 6137): query failed after returning 9 values (BAD_INDEX)
+D/CCodecConfig( 6137): c2 config diff is Dict {
+D/CCodecConfig( 6137):   c2::u32 coded.bitrate.value = 64000
+D/CCodecConfig( 6137):   c2::u32 input.buffers.max-size.value = 65536
+D/CCodecConfig( 6137):   c2::u32 input.delay.value = 0
+D/CCodecConfig( 6137):   string input.media-type.value = "audio/raw"
+D/CCodecConfig( 6137):   c2::u32 output.large-frame.max-size = 0
+D/CCodecConfig( 6137):   c2::u32 output.large-frame.threshold-size = 0
+D/CCodecConfig( 6137):   string output.media-type.value = "audio/raw"
+D/CCodecConfig( 6137):   c2::u32 raw.channel-count.value = 2
+D/CCodecConfig( 6137):   c2::u32 raw.pcm-encoding.value = 0
+D/CCodecConfig( 6137):   c2::u32 raw.sample-rate.value = 44100
+D/CCodecConfig( 6137): }
+E/MediaCodec( 6137): Media Quality Service not found.
+D/CCodec  ( 6137): [c2.android.raw.decoder] buffers are bound to CCodec for this session
+D/CCodecConfig( 6137): no c2 equivalents for durationUs
+D/CCodecConfig( 6137): no c2 equivalents for track-id
+D/CCodecConfig( 6137): no c2 equivalents for bits-per-sample
+D/CCodecConfig( 6137): no c2 equivalents for flags
+D/CCodecConfig( 6137): c2 config diff is   c2::u32 raw.channel-count.value = 1
+W/Codec2Client( 6137): query -- param skipped: index = 1107298332.
+D/CCodec  ( 6137): encoding statistics level = 0
+D/CCodec  ( 6137): setup formats input: AMessage(what = 0x00000000) = {
+D/CCodec  ( 6137):   int32_t android._codec-pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t bitrate = 64000
+D/CCodec  ( 6137):   int32_t channel-count = 1
+D/CCodec  ( 6137):   int32_t max-input-size = 65536
+D/CCodec  ( 6137):   string mime = "audio/raw"
+D/CCodec  ( 6137):   int32_t pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t sample-rate = 44100
+D/CCodec  ( 6137): }
+D/CCodec  ( 6137): setup formats output: AMessage(what = 0x00000000) = {
+D/CCodec  ( 6137):   int32_t android._codec-pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t buffer-batch-max-output-size = 0
+D/CCodec  ( 6137):   int32_t buffer-batch-threshold-output-size = 0
+D/CCodec  ( 6137):   int32_t channel-count = 1
+D/CCodec  ( 6137):   string mime = "audio/raw"
+D/CCodec  ( 6137):   int32_t pcm-encoding = 2
+D/CCodec  ( 6137):   int32_t sample-rate = 44100
+D/CCodec  ( 6137):   int32_t channel-mask = 0
+D/CCodec  ( 6137):   int32_t android._config-pcm-encoding = 2
+D/CCodec  ( 6137): }
+I/CCodecConfig( 6137): query failed after returning 9 values (BAD_INDEX)
+E/mzsh.tiles_club( 6137): Failed to query component interface for required system resources: 6
+W/Codec2Client( 6137): query -- param skipped: index = 1342179345.
+W/Codec2Client( 6137): query -- param skipped: index = 2415921170.
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#805] Created input block pool with allocatorID 16 => poolID 28 - OK (0)
+I/CCodecBufferChannel( 6137): [c2.android.raw.decoder#805] Created output block pool with allocatorID 16 => poolID 61 - OK
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#805] Configured output block pool ids 61 => OK
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#805] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#805] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel( 6137): [c2.android.raw.decoder#805] MediaCodec discarded an unknown buffer
+I/hw-BpHwBinder( 6137): onLastStrongRef automatically unlinking death recipients
+D/BufferPoolAccessor2.0( 6137): evictor expired: 1, evicted: 0
+D/BufferPoolAccessor2.0( 6137): bufferpool2 0x78153c9fe958 : 0(0 size) total buffers - 0(0 size) used buffers - 0/5 (recycle/alloc) - 1/2 (fetch/transfer)
+D/BufferPoolAccessor2.0( 6137): evictor expired: 2, evicted: 1
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/mzsh.tiles_club( 6137): Background concurrent mark compact GC freed 10MB AllocSpace bytes, 0(0B) LOS objects, 49% free, 10MB/20MB, paused 24.345ms,11.198ms total 539.682ms
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+I/mzsh.tiles_club( 6137): Background concurrent mark compact GC freed 10237KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 10MB/20MB, paused 9.404ms,12.125ms total 179.135ms
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+D/DynamitePackage( 6137): Instantiating com.google.android.gms.ads.ChimeraAdManagerCreatorImpl
+I/Ads     ( 6137): This request is sent from a test device.
+W/ServiceBindIntentUtils( 6137): Dynamic lookup for intent failed for action: com.google.android.gms.ads.service.START
+I/Ads     ( 6137): Ad failed to load : 3
+I/mzsh.tiles_club( 6137): Background concurrent mark compact GC freed 10202KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 10MB/20MB, paused 5.465ms,14.126ms total 176.462ms
+Lost connection to device.
